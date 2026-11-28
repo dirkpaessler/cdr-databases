@@ -34,7 +34,7 @@ jobs:
           c, r, s = h.get("companies", {}), h.get("researchers", {}), h.get("shops", {})
           print(f"Data release {v} of Captain Drawdown's CDR Databases (data as of {m.get('as_of')}).\n")
           print(f"- {c.get('published', 0):,} published carbon removal companies ({c.get('active_total', c.get('database_total', 0)):,} monitored), CC BY-NC-SA 4.0")
-          print(f"- {r.get('total', 0):,} researchers with a CDR paper since 2021 (calibrated estimate {r.get('calibrated_estimate', 0):,}), {len(m.get('top_lists', []))} pathway top lists, CC BY 4.0")
+          print(f"- {r.get('total', 0):,} researchers with a CDR paper since 2021, {len(m.get('top_lists', []))} pathway top lists, CC BY 4.0")
           print(f"- {s.get('count', 0)} shops with live prices, CC BY 4.0\n")
           print(f"Files: `v1/{v}/` (zip attached). Documentation: https://captaindrawdown.com/data/ · API: https://captaindrawdown.com/api/ · Hugging Face: https://huggingface.co/carbondrawdowninitiative\n")
           print("Cite as:")

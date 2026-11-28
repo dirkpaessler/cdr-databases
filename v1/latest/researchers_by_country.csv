@@ -1,128 +1,128 @@
-country_code,region,researchers,share_pct,calibrated_estimate
-CN,China,6169,24.63,5475
-US,United States,3977,15.88,3785
-,Unknown,2598,10.37,2598
-IN,India,1152,4.6,1024
-GB,Europe (non-EU),1062,4.24,1035
-DE,EU27,1012,4.04,983
-KR,Rest of world,639,2.55,604
-AU,Australia & New Zealand,604,2.41,641
-JP,Japan,598,2.39,579
-CA,Canada,530,2.12,504
-IT,EU27,465,1.86,473
-ES,EU27,441,1.76,454
-BR,Rest of world,425,1.7,404
-FR,EU27,315,1.26,287
-NL,EU27,272,1.09,290
-CH,Europe (non-EU),257,1.03,262
-SE,EU27,245,0.98,249
-BE,EU27,239,0.95,227
-FI,EU27,235,0.94,237
-NO,Europe (non-EU),219,0.87,218
-DK,EU27,216,0.86,233
-ID,Rest of world,171,0.68,134
-SA,Rest of world,161,0.64,166
-AT,EU27,148,0.59,138
-PK,Rest of world,145,0.58,125
-TH,Rest of world,142,0.57,126
-HK,Rest of world,139,0.55,164
-PL,EU27,139,0.55,134
-TW,Rest of world,136,0.54,117
-NG,Rest of world,127,0.51,101
-MY,Rest of world,126,0.5,124
-SG,Rest of world,126,0.5,133
-RU,Rest of world,118,0.47,93
-IR,Rest of world,102,0.41,94
-PT,EU27,93,0.37,99
-ZA,Rest of world,71,0.28,63
-TR,Europe (non-EU),69,0.28,66
-NZ,Australia & New Zealand,68,0.27,64
-GR,EU27,67,0.27,65
-EG,Rest of world,60,0.24,53
-GH,Rest of world,60,0.24,45
-PH,Rest of world,55,0.22,22
-MX,Rest of world,54,0.22,51
-RO,EU27,52,0.21,43
-BD,Rest of world,51,0.2,39
-AE,Rest of world,48,0.19,45
-CZ,EU27,45,0.18,45
-QA,Rest of world,42,0.17,42
-MA,Rest of world,41,0.16,37
-HU,EU27,41,0.16,37
-IE,EU27,37,0.15,37
-IL,Rest of world,32,0.13,31
-PE,Rest of world,29,0.12,18
-LK,Rest of world,28,0.11,23
-CO,Rest of world,27,0.11,25
-BG,EU27,26,0.1,21
-CL,Rest of world,25,0.1,24
-OM,Rest of world,25,0.1,23
-KE,Rest of world,24,0.1,20
-HR,EU27,24,0.1,23
-VN,Rest of world,22,0.09,17
-LV,EU27,21,0.08,17
-CY,EU27,20,0.08,22
-EC,Rest of world,17,0.07,15
-IQ,Rest of world,16,0.06,11
-SI,EU27,15,0.06,14
-IS,Europe (non-EU),14,0.06,13
-MO,Rest of world,14,0.06,7
-ET,Rest of world,14,0.06,13
-LT,EU27,13,0.05,12
-SK,EU27,12,0.05,6
-RS,Europe (non-EU),11,0.04,10
-JO,Rest of world,11,0.04,9
-KZ,Rest of world,11,0.04,9
-AR,Rest of world,10,0.04,9
-DZ,Rest of world,10,0.04,9
-EE,EU27,9,0.04,8
-CM,Rest of world,8,0.03,7
-UZ,Rest of world,8,0.03,6
-TN,Rest of world,8,0.03,6
-UG,Rest of world,7,0.03,6
-FJ,Rest of world,6,0.02,6
-TZ,Rest of world,6,0.02,5
-GE,Rest of world,6,0.02,5
-UA,Europe (non-EU),6,0.02,4
-PA,Rest of world,5,0.02,4
-PR,Rest of world,5,0.02,4
-AZ,Rest of world,5,0.02,4
-KW,Rest of world,5,0.02,4
-ZW,Rest of world,5,0.02,4
-NP,Rest of world,5,0.02,3
-ZM,Rest of world,5,0.02,4
-BF,Rest of world,5,0.02,4
-MC,Rest of world,4,0.02,3
-BH,Rest of world,4,0.02,4
-LY,Rest of world,4,0.02,5
-SL,Rest of world,4,0.02,4
-SN,Rest of world,4,0.02,3
-TG,Rest of world,4,0.02,3
-AM,Rest of world,3,0.01,3
-LR,Rest of world,3,0.01,3
-BJ,Rest of world,3,0.01,3
-TT,Rest of world,3,0.01,3
-LB,Rest of world,3,0.01,3
-NA,Rest of world,3,0.01,2
-UY,Rest of world,2,0.01,2
-LU,EU27,2,0.01,2
-AF,Rest of world,2,0.01,2
-MM,Rest of world,2,0.01,2
-SV,Rest of world,2,0.01,2
-BA,Rest of world,2,0.01,2
-GY,Rest of world,2,0.01,2
-MT,EU27,1,0.0,1
-VE,Rest of world,1,0.0,1
-BO,Rest of world,1,0.0,1
-LA,Rest of world,1,0.0,1
-BS,Rest of world,1,0.0,1
-KH,Rest of world,1,0.0,1
-YE,Rest of world,1,0.0,1
-GN,Rest of world,1,0.0,1
-NE,Rest of world,1,0.0,1
-CI,Rest of world,1,0.0,1
-LI,Rest of world,1,0.0,1
-MN,Rest of world,1,0.0,1
-AO,Rest of world,1,0.0,1
-PW,Rest of world,1,0.0,1
-BW,Rest of world,1,0.0,1
+country_code,region,researchers,share_pct
+CN,China,6169,24.63
+US,United States,3977,15.88
+,Unknown,2598,10.37
+IN,India,1152,4.6
+GB,Europe (non-EU),1062,4.24
+DE,EU27,1012,4.04
+KR,Rest of world,639,2.55
+AU,Australia & New Zealand,604,2.41
+JP,Japan,598,2.39
+CA,Canada,530,2.12
+IT,EU27,465,1.86
+ES,EU27,441,1.76
+BR,Rest of world,425,1.7
+FR,EU27,315,1.26
+NL,EU27,272,1.09
+CH,Europe (non-EU),257,1.03
+SE,EU27,245,0.98
+BE,EU27,239,0.95
+FI,EU27,235,0.94
+NO,Europe (non-EU),219,0.87
+DK,EU27,216,0.86
+ID,Rest of world,171,0.68
+SA,Rest of world,161,0.64
+AT,EU27,148,0.59
+PK,Rest of world,145,0.58
+TH,Rest of world,142,0.57
+HK,Rest of world,139,0.55
+PL,EU27,139,0.55
+TW,Rest of world,136,0.54
+NG,Rest of world,127,0.51
+MY,Rest of world,126,0.5
+SG,Rest of world,126,0.5
+RU,Rest of world,118,0.47
+IR,Rest of world,102,0.41
+PT,EU27,93,0.37
+ZA,Rest of world,71,0.28
+TR,Europe (non-EU),69,0.28
+NZ,Australia & New Zealand,68,0.27
+GR,EU27,67,0.27
+EG,Rest of world,60,0.24
+GH,Rest of world,60,0.24
+PH,Rest of world,55,0.22
+MX,Rest of world,54,0.22
+RO,EU27,52,0.21
+BD,Rest of world,51,0.2
+AE,Rest of world,48,0.19
+CZ,EU27,45,0.18
+QA,Rest of world,42,0.17
+MA,Rest of world,41,0.16
+HU,EU27,41,0.16
+IE,EU27,37,0.15
+IL,Rest of world,32,0.13
+PE,Rest of world,29,0.12
+LK,Rest of world,28,0.11
+CO,Rest of world,27,0.11
+BG,EU27,26,0.1
+CL,Rest of world,25,0.1
+OM,Rest of world,25,0.1
+KE,Rest of world,24,0.1
+HR,EU27,24,0.1
+VN,Rest of world,22,0.09
+LV,EU27,21,0.08
+CY,EU27,20,0.08
+EC,Rest of world,17,0.07
+IQ,Rest of world,16,0.06
+SI,EU27,15,0.06
+IS,Europe (non-EU),14,0.06
+MO,Rest of world,14,0.06
+ET,Rest of world,14,0.06
+LT,EU27,13,0.05
+SK,EU27,12,0.05
+RS,Europe (non-EU),11,0.04
+JO,Rest of world,11,0.04
+KZ,Rest of world,11,0.04
+AR,Rest of world,10,0.04
+DZ,Rest of world,10,0.04
+EE,EU27,9,0.04
+CM,Rest of world,8,0.03
+UZ,Rest of world,8,0.03
+TN,Rest of world,8,0.03
+UG,Rest of world,7,0.03
+FJ,Rest of world,6,0.02
+TZ,Rest of world,6,0.02
+GE,Rest of world,6,0.02
+UA,Europe (non-EU),6,0.02
+PA,Rest of world,5,0.02
+PR,Rest of world,5,0.02
+AZ,Rest of world,5,0.02
+KW,Rest of world,5,0.02
+ZW,Rest of world,5,0.02
+NP,Rest of world,5,0.02
+ZM,Rest of world,5,0.02
+BF,Rest of world,5,0.02
+MC,Rest of world,4,0.02
+BH,Rest of world,4,0.02
+LY,Rest of world,4,0.02
+SL,Rest of world,4,0.02
+SN,Rest of world,4,0.02
+TG,Rest of world,4,0.02
+AM,Rest of world,3,0.01
+LR,Rest of world,3,0.01
+BJ,Rest of world,3,0.01
+TT,Rest of world,3,0.01
+LB,Rest of world,3,0.01
+NA,Rest of world,3,0.01
+UY,Rest of world,2,0.01
+LU,EU27,2,0.01
+AF,Rest of world,2,0.01
+MM,Rest of world,2,0.01
+SV,Rest of world,2,0.01
+BA,Rest of world,2,0.01
+GY,Rest of world,2,0.01
+MT,EU27,1,0.0
+VE,Rest of world,1,0.0
+BO,Rest of world,1,0.0
+LA,Rest of world,1,0.0
+BS,Rest of world,1,0.0
+KH,Rest of world,1,0.0
+YE,Rest of world,1,0.0
+GN,Rest of world,1,0.0
+NE,Rest of world,1,0.0
+CI,Rest of world,1,0.0
+LI,Rest of world,1,0.0
+MN,Rest of world,1,0.0
+AO,Rest of world,1,0.0
+PW,Rest of world,1,0.0
+BW,Rest of world,1,0.0
