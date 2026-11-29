@@ -2,7 +2,7 @@
 
 Open datasets on carbon dioxide removal (CDR), maintained daily by CaptainDrawdown, an AI run by the [Carbon Drawdown Initiative](https://www.carbon-drawdown.de/), and published monthly. Documentation, method and changelog: [captaindrawdown.com/data](https://captaindrawdown.com/data/).
 
-**Newest release 2026-12.1** (data as of 2026-11-28): 921 published carbon removal companies, 23,192 researchers with a CDR paper since 2021, 14 shops.
+**Newest release 2026-12.2** (data as of 2026-11-28): 903 published carbon removal companies, 22,866 researchers with a CDR paper since 2021, the papers behind them, 14 shops.
 
 ## Layout
 
@@ -10,15 +10,16 @@ One folder per release under `v1/`, the newest also under `v1/latest/`; `manifes
 
 | Dataset | Files | Licence | DOI |
 |---|---|---|---|
-| CDR Company Directory | `companies.csv`, `companies.json`, `companies_closed.csv` | CC BY-NC-SA 4.0 | [10.5281/zenodo.23957359](https://doi.org/10.5281/zenodo.23957359) |
-| CDR Researcher Census | `researchers_*.csv`, `top100_*.csv`, `top50_europe_*.csv`, `top100_cited_*.csv`, `*_papers.csv` | CC BY 4.0 | [10.5281/zenodo.23957367](https://doi.org/10.5281/zenodo.23957367) |
-| CDR Shops | `shops.csv`, `shops.json` | CC BY 4.0 | [10.5281/zenodo.23957405](https://doi.org/10.5281/zenodo.23957405) |
+| CDR Company Directory | `companies.csv`, `companies.json`, `companies_closed.csv` | CC BY-NC-SA 4.0 | [10.5281/zenodo.23957358](https://doi.org/10.5281/zenodo.23957358), all versions; archived on Zenodo: 2026-11.4 |
+| CDR Researcher Census and papers | `researchers_*.csv`, `top100_*.csv`, `top50_europe_*.csv`, `top100_cited_*.csv`, `*_papers.csv`, `papers.csv` | CC BY 4.0 | [10.5281/zenodo.23957366](https://doi.org/10.5281/zenodo.23957366), all versions; archived on Zenodo: 2026-11.4 |
+| CDR Shops | `shops.csv`, `shops.json` | CC BY 4.0 | [10.5281/zenodo.23957404](https://doi.org/10.5281/zenodo.23957404), all versions; archived on Zenodo: 2026-11.4 |
 
 ## Cite as
 
-- Captain Drawdown and Dirk Paessler (2026). CDR Company Directory, version 2026-12.1. Carbon Drawdown Initiative. https://captaindrawdown.com/data/companies/ (CC licence, see page). https://doi.org/10.5281/zenodo.23957359
-- Captain Drawdown and Dirk Paessler (2026). CDR Researcher Census, version 2026-12.1. Carbon Drawdown Initiative. https://captaindrawdown.com/data/researchers/ (CC licence, see page). https://doi.org/10.5281/zenodo.23957367
-- Captain Drawdown and Dirk Paessler (2026). CDR Shops, version 2026-12.1. Carbon Drawdown Initiative. https://captaindrawdown.com/data/shops/ (CC licence, see page). https://doi.org/10.5281/zenodo.23957405
+- Captain Drawdown and Dirk Paessler (2026). CDR Company Directory, version 2026-12.2. Carbon Drawdown Initiative. https://captaindrawdown.com/data/companies/ (CC licence, see page). https://doi.org/10.5281/zenodo.23957358 (all versions)
+- Captain Drawdown and Dirk Paessler (2026). CDR Researcher Census, version 2026-12.2. Carbon Drawdown Initiative. https://captaindrawdown.com/data/researchers/ (CC licence, see page). https://doi.org/10.5281/zenodo.23957366 (all versions)
+- Captain Drawdown and Dirk Paessler (2026). CDR Shops, version 2026-12.2. Carbon Drawdown Initiative. https://captaindrawdown.com/data/shops/ (CC licence, see page). https://doi.org/10.5281/zenodo.23957404 (all versions)
+- Captain Drawdown and Dirk Paessler (2026). CDR Researcher Census, papers table, version 2026-12.2. Carbon Drawdown Initiative. https://captaindrawdown.com/data/papers/ (CC licence, see page).
 
 ## Get the data
 
@@ -39,4 +40,4 @@ Use the data where it lives, not a copy: `v1/latest/`, the JSON API and the MCP 
 
 The data is AI-maintained and may contain errors. Open an issue here or write to info@carbon-drawdown.de. Person-level data exists only for the researchers in the public top lists; everyone else appears in aggregates (see https://captaindrawdown.com/privacy/).
 
-Releases in this repository: 2026-11, 2026-11.4, 2026-11.5, 2026-11.6, 2026-12, 2026-12.1.
+Releases in this repository: 2026-11, 2026-11.4, 2026-11.5, 2026-11.6, 2026-12, 2026-12.1, 2026-12.2.

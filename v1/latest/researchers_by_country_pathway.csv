@@ -1,81 +1,81 @@
 country_code,pathway,researchers
-CN,Biochar,2904
-US,DAC,1540
-CN,DAC,1437
-IN,Biochar,743
-,Biochar,615
-,DAC,550
-US,Ocean CDR,525
-US,Biochar,520
+CN,Biochar,2886
+US,DAC,1518
+CN,DAC,1407
+IN,Biochar,729
+,Biochar,607
+,DAC,524
+US,Ocean CDR,514
+US,Biochar,513
 CN,Ocean CDR,344
-CN,Enhanced Weathering,341
-US,Enhanced Weathering,324
-CN,BECCS,312
-US,CDR in general,299
-,CDR in general,276
+CN,Enhanced Weathering,336
+US,Enhanced Weathering,325
+US,CDR in general,311
+CN,BECCS,301
+,CDR in general,271
 US,BECCS,262
-GB,DAC,252
 CN,Mineralization,247
-,BECCS,238
+GB,DAC,239
+,BECCS,234
 KR,DAC,230
-DE,DAC,223
-,Enhanced Weathering,219
-JP,DAC,215
-,Ocean CDR,214
-IT,Biochar,199
-DE,Ocean CDR,198
-KR,Biochar,189
-CN,CDR in general,188
+DE,DAC,219
+,Enhanced Weathering,211
+JP,DAC,209
+,Ocean CDR,205
+IT,Biochar,196
+DE,Ocean CDR,192
 BR,Biochar,188
-DE,CDR in general,184
-GB,CDR in general,174
-US,Mineralization,174
-AU,Biochar,170
-GB,Enhanced Weathering,167
-CA,DAC,164
+CN,CDR in general,187
+KR,Biochar,186
+DE,CDR in general,179
+GB,CDR in general,173
+GB,Enhanced Weathering,168
+AU,Biochar,167
+US,Mineralization,164
+CA,DAC,162
 DE,Biochar,157
-AU,DAC,142
-GB,BECCS,140
-GB,Biochar,136
-IN,DAC,112
-ES,DAC,111
+AU,DAC,141
+GB,BECCS,137
+GB,Biochar,131
+IN,DAC,111
+ES,DAC,108
 AU,Ocean CDR,106
-ES,Biochar,99
+ES,Biochar,98
 JP,Biochar,96
 PK,Biochar,94
 SE,BECCS,93
 GB,Ocean CDR,91
-,Mineralization,91
 BR,BECCS,89
-DE,Enhanced Weathering,87
+DE,Enhanced Weathering,86
+,Mineralization,84
 JP,Enhanced Weathering,84
 ID,Biochar,82
 CA,Ocean CDR,78
 CA,Biochar,77
 FI,Biochar,76
-NG,Biochar,74
 CH,DAC,73
-NL,DAC,73
-CA,Mineralization,71
-IT,DAC,70
+NG,Biochar,72
+NL,DAC,71
+CA,Mineralization,70
 ES,BECCS,68
 DE,BECCS,68
-DK,Biochar,68
+DK,Biochar,67
 TH,Biochar,67
-BE,Enhanced Weathering,66
-SA,DAC,66
-PL,Biochar,66
-IN,Ocean CDR,65
-FR,DAC,62
-FR,Biochar,62
-IT,Ocean CDR,61
+SA,DAC,65
+BE,Enhanced Weathering,63
+IT,DAC,62
+IN,Ocean CDR,62
+PL,Biochar,62
+FR,DAC,61
+FR,Biochar,61
+IT,Ocean CDR,60
 KR,CDR in general,58
 TW,Biochar,58
-IN,CDR in general,57
+IN,CDR in general,56
 FI,DAC,56
 MY,Biochar,55
+ES,Ocean CDR,54
 NO,BECCS,54
-ES,Ocean CDR,53
 SG,DAC,53
 FI,BECCS,52
 BR,Enhanced Weathering,52
@@ -83,102 +83,100 @@ NL,BECCS,50
 BE,Biochar,50
 CH,CDR in general,49
 JP,Ocean CDR,47
+FR,BECCS,47
 IN,BECCS,47
-FR,BECCS,46
 AU,Mineralization,46
-DK,BECCS,45
 SE,DAC,45
-DK,DAC,45
 IR,DAC,45
 NO,Biochar,45
-AU,CDR in general,43
+DK,BECCS,43
 NO,Ocean CDR,43
 CA,Enhanced Weathering,43
-IT,BECCS,43
+DK,DAC,43
 HK,DAC,43
 SA,Biochar,43
-FR,Ocean CDR,42
-PL,BECCS,42
+IT,BECCS,42
 NO,CDR in general,41
+FR,Ocean CDR,41
 IN,Enhanced Weathering,41
+AU,CDR in general,40
 US,Biomass Burial,40
 HK,Biochar,40
-RU,Biochar,40
+PL,BECCS,40
 BR,DAC,38
 PT,Biochar,38
+RU,Biochar,38
 BD,Biochar,38
 IT,Mineralization,37
 TH,DAC,37
 AT,CDR in general,36
-FR,CDR in general,36
 CH,Biochar,36
 RU,DAC,36
 AU,Enhanced Weathering,35
+FR,CDR in general,34
 TR,Biochar,34
 CH,Enhanced Weathering,33
 FR,Enhanced Weathering,33
 GH,Biochar,33
 NL,Biochar,32
+CA,CDR in general,32
 SE,Biochar,32
-CA,CDR in general,31
 ZA,Biochar,31
 RO,Biochar,31
 BE,Ocean CDR,30
+NL,Ocean CDR,30
 BE,DAC,30
 GR,Biochar,30
 SG,Biochar,30
 JP,CDR in general,29
-NL,Ocean CDR,29
 GB,Mineralization,29
 TW,DAC,29
+NL,CDR in general,28
 AT,DAC,28
 AT,BECCS,28
 ID,DAC,28
 JP,Mineralization,28
-NL,CDR in general,27
 NO,DAC,27
 KR,Ocean CDR,27
 CA,BECCS,27
 NG,DAC,26
 IR,Biochar,26
-IT,CDR in general,25
-EG,Biochar,25
 KR,BECCS,25
-PK,DAC,25
-SE,CDR in general,24
-PH,Biochar,24
+IT,CDR in general,24
 PT,Ocean CDR,24
+EG,Biochar,24
 DE,Mineralization,24
+PK,DAC,24
 PE,Biochar,24
 MX,Biochar,24
-KR,Enhanced Weathering,23
+PH,Biochar,23
 AU,BECCS,23
+SE,CDR in general,22
+KR,Enhanced Weathering,22
 QA,DAC,22
 AE,DAC,22
 DK,Enhanced Weathering,21
 MY,DAC,21
 GH,Enhanced Weathering,21
-IN,Mineralization,21
 BR,Mineralization,21
-GR,BECCS,21
 ID,BECCS,21
 ES,CDR in general,20
 AT,Biochar,20
 ,Biomass Burial,20
+IN,Mineralization,20
 LK,Biochar,20
 HR,Biochar,20
 ES,Enhanced Weathering,19
 ID,Ocean CDR,19
 JP,BECCS,19
 CH,BECCS,18
-FI,CDR in general,18
 NL,Enhanced Weathering,18
-ES,Mineralization,18
+GR,BECCS,18
 KE,Biochar,17
-AE,Biochar,16
+IL,Ocean CDR,17
+FI,CDR in general,16
 SE,Enhanced Weathering,16
 NZ,Biochar,16
-IL,Ocean CDR,16
 TR,DAC,16
 RU,Mineralization,16
 CZ,DAC,16
@@ -186,62 +184,63 @@ MX,DAC,16
 DK,CDR in general,15
 BE,CDR in general,15
 CH,Ocean CDR,15
-CH,Mineralization,15
 SE,Ocean CDR,15
+AE,Biochar,15
 SA,Mineralization,15
 FR,Mineralization,15
+CZ,Biochar,15
 HK,Ocean CDR,14
 FI,Ocean CDR,14
-SA,BECCS,14
 PL,DAC,14
 MA,DAC,14
 AU,Biomass Burial,14
 TH,BECCS,14
-CZ,Biochar,14
 BG,Mineralization,14
+NZ,Enhanced Weathering,14
 BR,CDR in general,13
 TW,Enhanced Weathering,13
 MY,BECCS,13
+SA,BECCS,13
 MY,Mineralization,13
 IE,DAC,13
 QA,Biochar,13
-LV,Biochar,13
 EG,DAC,13
 GB,Biomass Burial,13
 MA,Biochar,13
 HU,Biochar,13
-NZ,Enhanced Weathering,13
+CH,Mineralization,12
 ZA,DAC,12
+DK,Ocean CDR,12
 CH,Biomass Burial,12
 HK,Mineralization,12
-DK,Ocean CDR,11
+NZ,Ocean CDR,11
 BE,Mineralization,11
 PT,CDR in general,11
-CO,Biochar,11
 RS,Biochar,11
 SG,BECCS,11
-PH,CDR in general,10
 IT,Enhanced Weathering,10
-NZ,Ocean CDR,10
 NG,CDR in general,10
 BE,Biomass Burial,10
 IR,CDR in general,10
 TW,BECCS,10
+ES,Mineralization,10
 RO,BECCS,10
-ET,Biochar,10
 CY,Biochar,10
+SA,CDR in general,9
 OM,Biochar,9
 PT,BECCS,9
+CO,Biochar,9
 ZA,Ocean CDR,9
 BD,DAC,9
 TH,Mineralization,9
 LT,Biochar,9
 SK,Biochar,9
 VN,Biochar,9
+ET,Biochar,9
 DZ,Biochar,9
 OM,Ocean CDR,9
+PH,CDR in general,8
 MY,CDR in general,8
-SA,CDR in general,8
 CN,Biomass Burial,8
 NZ,BECCS,8
 EG,CDR in general,8
@@ -255,32 +254,33 @@ IR,BECCS,8
 CL,Biochar,8
 BG,DAC,8
 AT,Enhanced Weathering,7
+PH,Enhanced Weathering,7
 PK,BECCS,7
 PH,DAC,7
 SG,Enhanced Weathering,7
 ID,Mineralization,7
 TR,CDR in general,7
+ZA,CDR in general,7
 PT,DAC,7
 HU,DAC,7
 MY,Enhanced Weathering,7
 PL,Ocean CDR,7
 GR,DAC,7
-MX,BECCS,7
-HK,BECCS,7
 BE,BECCS,7
 TN,Biochar,7
 HK,CDR in general,6
-TW,CDR in general,6
 ZA,Mineralization,6
 TH,CDR in general,6
 FR,Biomass Burial,6
-PH,Enhanced Weathering,6
 RU,CDR in general,6
 IE,BECCS,6
 TR,Mineralization,6
 CM,DAC,6
+LV,Biochar,6
 SI,DAC,6
 EE,DAC,6
+MX,BECCS,6
+HK,BECCS,6
 HU,BECCS,6
 EC,Biochar,6
 KZ,Biochar,6
@@ -294,7 +294,6 @@ BR,Ocean CDR,5
 RU,BECCS,5
 DE,Biomass Burial,5
 IS,DAC,5
-ZA,CDR in general,5
 TZ,Biochar,5
 PL,Mineralization,5
 HK,Enhanced Weathering,5
@@ -346,7 +345,6 @@ PL,Enhanced Weathering,4
 NL,Mineralization,4
 KE,Ocean CDR,4
 UG,CDR in general,4
-CO,Mineralization,4
 CY,Mineralization,4
 IE,CDR in general,3
 AT,Ocean CDR,3
@@ -360,9 +358,7 @@ CO,CDR in general,3
 ZA,BECCS,3
 QA,BECCS,3
 BJ,Biochar,3
-IL,DAC,3
 MX,Ocean CDR,3
-LV,CDR in general,3
 TR,Ocean CDR,3
 SA,Enhanced Weathering,3
 RU,Enhanced Weathering,3
@@ -370,9 +366,11 @@ ZW,BECCS,3
 CO,DAC,3
 NZ,DAC,3
 JO,DAC,3
+CL,Ocean CDR,3
 TG,Biochar,3
 NA,Biochar,3
 IR,Ocean CDR,3
+CO,Mineralization,3
 KZ,Mineralization,3
 LV,Biomass Burial,3
 UA,Biochar,3
@@ -399,10 +397,10 @@ ET,DAC,2
 NP,CDR in general,2
 MO,DAC,2
 HR,BECCS,2
+IL,DAC,2
 BA,BECCS,2
 UZ,BECCS,2
 UA,BECCS,2
-CL,Ocean CDR,2
 EG,BECCS,2
 PA,Biochar,2
 CM,Biochar,2
@@ -410,23 +408,21 @@ NP,Biochar,2
 KW,Biochar,2
 EE,Biochar,2
 UG,Biochar,2
-AM,Biochar,2
 LB,Biochar,2
 BG,Biochar,2
 IS,Enhanced Weathering,2
 FI,Enhanced Weathering,2
 LT,Enhanced Weathering,2
 PT,Mineralization,2
+LV,CDR in general,2
 EG,Ocean CDR,2
 PH,Ocean CDR,2
 KZ,DAC,2
 PH,Biomass Burial,2
-LK,CDR in general,2
 GH,DAC,2
 CZ,BECCS,2
 ZW,Biochar,2
 AR,Mineralization,2
-LV,Ocean CDR,2
 GR,Mineralization,2
 SK,Biomass Burial,2
 CL,Biomass Burial,2
@@ -434,6 +430,7 @@ LR,Biochar,2
 CY,CDR in general,1
 AR,BECCS,1
 BD,BECCS,1
+TW,CDR in general,1
 PA,Ocean CDR,1
 CL,Enhanced Weathering,1
 AM,Ocean CDR,1
@@ -442,7 +439,6 @@ PR,CDR in general,1
 HR,Ocean CDR,1
 IS,CDR in general,1
 FJ,CDR in general,1
-LU,Ocean CDR,1
 KW,BECCS,1
 LT,CDR in general,1
 CA,Biomass Burial,1
@@ -475,6 +471,7 @@ LU,Biochar,1
 IS,Biochar,1
 JO,BECCS,1
 GN,Biochar,1
+AM,Biochar,1
 NE,Biochar,1
 AR,Biochar,1
 IQ,BECCS,1
