@@ -66,7 +66,8 @@ MALTA = (14.4, 35.9)                             # not in the 110m file: drawn a
 NARROW = ("BECCS", "DAC")
 OTHER = ("Biochar", "Enhanced Weathering", "Mineralization", "Ocean CDR", "Biomass Burial")
 PERMANENT = NARROW + OTHER                      # every pathway with a removal
-ENABLING = "Enabling Tech"                      # not a removal pathway, not on the maps
+ENABLING = "CDR in general"                     # enabling companies across pathways: not a removal pathway, not on the maps
+FORMER = {"Enabling Tech": ENABLING}            # the value until release 2026-12
 PATHWAY_PANELS = [
     ("BECCS", "BioCCS"), ("DAC", "DACCS"), ("Biochar", "Biochar"),
     ("Enhanced Weathering", "Enhanced weathering"), ("Mineralization", "Mineralisation"),
@@ -97,7 +98,7 @@ def load_companies(data: Path) -> dict[str, collections.Counter]:
     with open(data / "companies.csv", encoding="utf-8") as fh:
         for r in csv.DictReader(fh):
             if r["country_code"] in tab:
-                tab[r["country_code"]][r["pathway_primary"]] += 1
+                tab[r["country_code"]][FORMER.get(r["pathway_primary"], r["pathway_primary"])] += 1
     return tab
 
 
@@ -280,8 +281,8 @@ def make_pathway_set(tab, release: str, out: Path) -> Path:
     fig.suptitle("EU27 carbon removal companies, one map per pathway", x=0.012, ha="left", fontsize=24,
                  fontweight="semibold", y=0.985)
     fig.text(0.012, 0.025,
-             f"Published companies by primary pathway, Captain Drawdown Data release {release}; enabling technology "
-             f"({sum(t[ENABLING] for t in tab.values())} EU27 companies) is not a removal pathway and is not shown. "
+             f"Published companies by primary pathway, Captain Drawdown Data release {release}; enabling companies that "
+             f"serve several pathways ({sum(t[ENABLING] for t in tab.values())} in the EU27) are not shown. "
              "Map: Natural Earth.", fontsize=11, color=INK_MUTED, ha="left", va="bottom")
     return save(fig, out, release)
 
