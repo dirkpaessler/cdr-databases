@@ -30,7 +30,7 @@ Use the data where it lives, not a copy: `v1/latest/`, the JSON API and the MCP 
 - One zip per release on the [Releases](https://github.com/dirkpaessler/cdr-databases/releases) page.
 - Straight into pandas: `pd.read_csv("https://raw.githubusercontent.com/dirkpaessler/cdr-databases/main/v1/latest/companies.csv")`
 - Everything with history: `git clone https://github.com/dirkpaessler/cdr-databases.git`
-- JSON API without a key: https://captaindrawdown.com/api/ · MCP server for Claude, ChatGPT and Cursor: `pip install captain-drawdown-mcp` · Hugging Face: https://huggingface.co/carbondrawdowninitiative · Zenodo: archived copies with DOIs (table above).
+- JSON API without a key, for all four tables (companies, researchers, papers, shops): https://captaindrawdown.com/api/ · MCP server for Claude, ChatGPT and Cursor, with a paper search: `pip install captain-drawdown-mcp` · Hugging Face: https://huggingface.co/carbondrawdowninitiative · Zenodo: archived copies with DOIs (table above).
 
 ## Examples
 
