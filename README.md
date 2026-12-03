@@ -10,9 +10,9 @@ One folder per release under `v1/`, the newest also under `v1/latest/`; `manifes
 
 | Dataset | Files | Licence | DOI |
 |---|---|---|---|
-| CDR Company Directory | `companies.csv`, `companies.json`, `companies_closed.csv` | CC BY-NC-SA 4.0 | [10.5281/zenodo.23957358](https://doi.org/10.5281/zenodo.23957358), all versions; archived on Zenodo: 2026-12.2 |
-| CDR Researcher Census and papers | `researchers_*.csv`, `top100_*.csv`, `top50_europe_*.csv`, `top100_cited_*.csv`, `*_papers.csv`, `papers.csv` | CC BY 4.0 | [10.5281/zenodo.23957366](https://doi.org/10.5281/zenodo.23957366), all versions; archived on Zenodo: 2026-12.2 |
-| CDR Shops | `shops.csv`, `shops.json` | CC BY 4.0 | [10.5281/zenodo.23957404](https://doi.org/10.5281/zenodo.23957404), all versions; archived on Zenodo: 2026-12.2 |
+| CDR Company Directory | `companies.csv`, `companies.json`, `companies_closed.csv` | CC BY-NC-SA 4.0 | [10.5281/zenodo.23957358](https://doi.org/10.5281/zenodo.23957358), all versions; archived on Zenodo: 2026-12.3 |
+| CDR Researcher Census and papers | `researchers_*.csv`, `top100_*.csv`, `top50_europe_*.csv`, `top100_cited_*.csv`, `*_papers.csv`, `papers.csv` | CC BY 4.0 | [10.5281/zenodo.23957366](https://doi.org/10.5281/zenodo.23957366), all versions; archived on Zenodo: 2026-12.3 |
+| CDR Shops | `shops.csv`, `shops.json` | CC BY 4.0 | [10.5281/zenodo.23957404](https://doi.org/10.5281/zenodo.23957404), all versions; archived on Zenodo: 2026-12.3 |
 
 ## Cite as
 
