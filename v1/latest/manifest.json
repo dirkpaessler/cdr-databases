@@ -1,10 +1,10 @@
 {
   "dataset": "Captain Drawdown's CDR Databases",
-  "version": "2026-12.3",
-  "as_of": "2026-12-03",
+  "version": "2026-12.4",
+  "as_of": "2026-12-07",
   "page": "https://captaindrawdown.com/data/",
   "license_line": "CC BY 4.0 for everything except the company table, which is CC BY-NC-SA 4.0 because the list the directory started from carries that licence.",
-  "cite_as_dataset": "Captain Drawdown and Dirk Paessler (2026). Captain Drawdown's CDR Databases, version 2026-12.3. Carbon Drawdown Initiative. https://captaindrawdown.com/data/ (CC licence, see page).",
+  "cite_as_dataset": "Captain Drawdown and Dirk Paessler (2026). Captain Drawdown's CDR Databases, version 2026-12.4. Carbon Drawdown Initiative. https://captaindrawdown.com/data/ (CC licence, see page).",
   "tables": {
     "companies": {
       "title": "Companies",
@@ -27,7 +27,7 @@
       "license": "CC BY 4.0"
     }
   },
-  "generated_at": "2026-12-03T11:54:43+00:00",
+  "generated_at": "2026-12-07T21:27:18+00:00",
   "publisher": "Captain Drawdown (Carbon Drawdown Initiative)",
   "contact": "info@carbon-drawdown.de",
   "pages": {
@@ -55,35 +55,35 @@
     }
   },
   "cite_as": {
-    "companies": "Captain Drawdown and Dirk Paessler (2026). CDR Company Directory, version 2026-12.3. Carbon Drawdown Initiative. https://captaindrawdown.com/data/companies/ (CC licence, see page).",
-    "researchers": "Captain Drawdown and Dirk Paessler (2026). CDR Researcher Census, version 2026-12.3. Carbon Drawdown Initiative. https://captaindrawdown.com/data/researchers/ (CC licence, see page).",
-    "shops": "Captain Drawdown and Dirk Paessler (2026). CDR Shops, version 2026-12.3. Carbon Drawdown Initiative. https://captaindrawdown.com/data/shops/ (CC licence, see page).",
-    "papers": "Captain Drawdown and Dirk Paessler (2026). CDR Researcher Census, papers table, version 2026-12.3. Carbon Drawdown Initiative. https://captaindrawdown.com/data/papers/ (CC licence, see page)."
+    "companies": "Captain Drawdown and Dirk Paessler (2026). CDR Company Directory, version 2026-12.4. Carbon Drawdown Initiative. https://captaindrawdown.com/data/companies/ (CC licence, see page).",
+    "researchers": "Captain Drawdown and Dirk Paessler (2026). CDR Researcher Census, version 2026-12.4. Carbon Drawdown Initiative. https://captaindrawdown.com/data/researchers/ (CC licence, see page).",
+    "shops": "Captain Drawdown and Dirk Paessler (2026). CDR Shops, version 2026-12.4. Carbon Drawdown Initiative. https://captaindrawdown.com/data/shops/ (CC licence, see page).",
+    "papers": "Captain Drawdown and Dirk Paessler (2026). CDR Researcher Census, papers table, version 2026-12.4. Carbon Drawdown Initiative. https://captaindrawdown.com/data/papers/ (CC licence, see page)."
   },
   "headline": {
     "companies": {
-      "published": 869,
-      "active_total": 1747,
+      "published": 875,
+      "active_total": 1734,
       "database_total": 2322,
       "countries": 67,
-      "suppliers": 628,
-      "enabling": 241,
-      "europe": 371,
+      "suppliers": 629,
+      "enabling": 246,
+      "europe": 375,
       "by_region": {
         "United States": 258,
-        "EU27": 234,
-        "Europe (non-EU)": 137,
-        "Rest of world": 113,
+        "EU27": 237,
+        "Europe (non-EU)": 138,
+        "Rest of world": 114,
         "Canada": 51,
         "India": 33,
         "Australia & New Zealand": 27,
         "China": 7,
         "Japan": 7,
-        "Unknown": 2
+        "Unknown": 3
       },
       "by_pathway": {
-        "Biochar": 416,
-        "CDR in general": 128,
+        "Biochar": 418,
+        "CDR in general": 132,
         "DAC": 106,
         "BECCS": 80,
         "Enhanced Weathering": 44,
@@ -94,23 +94,23 @@
       "closed": 34
     },
     "researchers": {
-      "total": 27403,
-      "with_country": 25046,
-      "countries": 130,
-      "institutions": 5734,
-      "papers_total": 7247,
-      "europe": 6721,
+      "total": 29032,
+      "with_country": 26598,
+      "countries": 132,
+      "institutions": 5864,
+      "papers_total": 7703,
+      "europe": 7118,
       "count_from": 2010,
-      "active": 23059,
+      "active": 24384,
       "active_from": 2021
     },
     "shops": {
       "count": 14
     },
     "papers": {
-      "since_2021": 7247,
-      "listed": 2664,
-      "works_since_2010": 9683
+      "since_2021": 7703,
+      "listed": 2826,
+      "works_since_2010": 10381
     }
   },
   "top_lists": [
@@ -121,11 +121,11 @@
       "researchers": 7059,
       "count_from": 2010,
       "active_from": 2021,
-      "global_csv": "/data/v1/2026-12.3/top100_dac.csv",
-      "europe_csv": "/data/v1/2026-12.3/top50_europe_dac.csv",
-      "cited_global_csv": "/data/v1/2026-12.3/top100_cited_dac.csv",
-      "cited_europe_csv": "/data/v1/2026-12.3/top50_europe_cited_dac.csv",
-      "papers_csv": "/data/v1/2026-12.3/top100_dac_papers.csv",
+      "global_csv": "/data/v1/2026-12.4/top100_dac.csv",
+      "europe_csv": "/data/v1/2026-12.4/top50_europe_dac.csv",
+      "cited_global_csv": "/data/v1/2026-12.4/top100_cited_dac.csv",
+      "cited_europe_csv": "/data/v1/2026-12.4/top50_europe_cited_dac.csv",
+      "papers_csv": "/data/v1/2026-12.4/top100_dac_papers.csv",
       "half_life_years": 3.0,
       "ranking_rules": "2026-12.1",
       "min_active_works": 2,
@@ -142,14 +142,14 @@
       "pathway": "BECCS",
       "slug": "beccs",
       "authors_with_papers": 2443,
-      "researchers": 3256,
+      "researchers": 3258,
       "count_from": 2010,
       "active_from": 2021,
-      "global_csv": "/data/v1/2026-12.3/top100_beccs.csv",
-      "europe_csv": "/data/v1/2026-12.3/top50_europe_beccs.csv",
-      "cited_global_csv": "/data/v1/2026-12.3/top100_cited_beccs.csv",
-      "cited_europe_csv": "/data/v1/2026-12.3/top50_europe_cited_beccs.csv",
-      "papers_csv": "/data/v1/2026-12.3/top100_beccs_papers.csv",
+      "global_csv": "/data/v1/2026-12.4/top100_beccs.csv",
+      "europe_csv": "/data/v1/2026-12.4/top50_europe_beccs.csv",
+      "cited_global_csv": "/data/v1/2026-12.4/top100_cited_beccs.csv",
+      "cited_europe_csv": "/data/v1/2026-12.4/top50_europe_cited_beccs.csv",
+      "papers_csv": "/data/v1/2026-12.4/top100_beccs_papers.csv",
       "half_life_years": 3.0,
       "ranking_rules": "2026-12.1",
       "min_active_works": 2,
@@ -165,15 +165,15 @@
     {
       "pathway": "Enhanced Weathering",
       "slug": "enhanced-weathering",
-      "authors_with_papers": 1999,
-      "researchers": 2142,
+      "authors_with_papers": 2015,
+      "researchers": 2158,
       "count_from": 2010,
       "active_from": 2021,
-      "global_csv": "/data/v1/2026-12.3/top100_enhanced-weathering.csv",
-      "europe_csv": "/data/v1/2026-12.3/top50_europe_enhanced-weathering.csv",
-      "cited_global_csv": "/data/v1/2026-12.3/top100_cited_enhanced-weathering.csv",
-      "cited_europe_csv": "/data/v1/2026-12.3/top50_europe_cited_enhanced-weathering.csv",
-      "papers_csv": "/data/v1/2026-12.3/top100_enhanced-weathering_papers.csv",
+      "global_csv": "/data/v1/2026-12.4/top100_enhanced-weathering.csv",
+      "europe_csv": "/data/v1/2026-12.4/top50_europe_enhanced-weathering.csv",
+      "cited_global_csv": "/data/v1/2026-12.4/top100_cited_enhanced-weathering.csv",
+      "cited_europe_csv": "/data/v1/2026-12.4/top50_europe_cited_enhanced-weathering.csv",
+      "papers_csv": "/data/v1/2026-12.4/top100_enhanced-weathering_papers.csv",
       "half_life_years": 3.0,
       "ranking_rules": "2026-12.1",
       "min_active_works": 2,
@@ -189,15 +189,15 @@
     {
       "pathway": "Ocean CDR",
       "slug": "ocean-cdr",
-      "authors_with_papers": 2467,
-      "researchers": 2678,
+      "authors_with_papers": 2468,
+      "researchers": 2683,
       "count_from": 2010,
       "active_from": 2021,
-      "global_csv": "/data/v1/2026-12.3/top100_ocean-cdr.csv",
-      "europe_csv": "/data/v1/2026-12.3/top50_europe_ocean-cdr.csv",
-      "cited_global_csv": "/data/v1/2026-12.3/top100_cited_ocean-cdr.csv",
-      "cited_europe_csv": "/data/v1/2026-12.3/top50_europe_cited_ocean-cdr.csv",
-      "papers_csv": "/data/v1/2026-12.3/top100_ocean-cdr_papers.csv",
+      "global_csv": "/data/v1/2026-12.4/top100_ocean-cdr.csv",
+      "europe_csv": "/data/v1/2026-12.4/top50_europe_ocean-cdr.csv",
+      "cited_global_csv": "/data/v1/2026-12.4/top100_cited_ocean-cdr.csv",
+      "cited_europe_csv": "/data/v1/2026-12.4/top50_europe_cited_ocean-cdr.csv",
+      "papers_csv": "/data/v1/2026-12.4/top100_ocean-cdr_papers.csv",
       "half_life_years": 3.0,
       "ranking_rules": "2026-12.1",
       "min_active_works": 2,
@@ -213,15 +213,15 @@
     {
       "pathway": "Biochar",
       "slug": "biochar",
-      "authors_with_papers": 8498,
-      "researchers": 10860,
+      "authors_with_papers": 8497,
+      "researchers": 10861,
       "count_from": 2010,
       "active_from": 2021,
-      "global_csv": "/data/v1/2026-12.3/top100_biochar.csv",
-      "europe_csv": "/data/v1/2026-12.3/top50_europe_biochar.csv",
-      "cited_global_csv": "/data/v1/2026-12.3/top100_cited_biochar.csv",
-      "cited_europe_csv": "/data/v1/2026-12.3/top50_europe_cited_biochar.csv",
-      "papers_csv": "/data/v1/2026-12.3/top100_biochar_papers.csv",
+      "global_csv": "/data/v1/2026-12.4/top100_biochar.csv",
+      "europe_csv": "/data/v1/2026-12.4/top50_europe_biochar.csv",
+      "cited_global_csv": "/data/v1/2026-12.4/top100_cited_biochar.csv",
+      "cited_europe_csv": "/data/v1/2026-12.4/top50_europe_cited_biochar.csv",
+      "papers_csv": "/data/v1/2026-12.4/top100_biochar_papers.csv",
       "half_life_years": 3.0,
       "ranking_rules": "2026-12.1",
       "min_active_works": 2,
@@ -237,26 +237,26 @@
     {
       "pathway": "Mineralization",
       "slug": "mineralization",
-      "authors_with_papers": 1962,
-      "researchers": 2242,
+      "authors_with_papers": 3338,
+      "researchers": 3941,
       "count_from": 2010,
       "active_from": 2021,
-      "global_csv": "/data/v1/2026-12.3/top100_mineralization.csv",
-      "europe_csv": "/data/v1/2026-12.3/top50_europe_mineralization.csv",
-      "cited_global_csv": "/data/v1/2026-12.3/top100_cited_mineralization.csv",
-      "cited_europe_csv": "/data/v1/2026-12.3/top50_europe_cited_mineralization.csv",
-      "papers_csv": "/data/v1/2026-12.3/top100_mineralization_papers.csv",
+      "global_csv": "/data/v1/2026-12.4/top100_mineralization.csv",
+      "europe_csv": "/data/v1/2026-12.4/top50_europe_mineralization.csv",
+      "cited_global_csv": "/data/v1/2026-12.4/top100_cited_mineralization.csv",
+      "cited_europe_csv": "/data/v1/2026-12.4/top50_europe_cited_mineralization.csv",
+      "papers_csv": "/data/v1/2026-12.4/top100_mineralization_papers.csv",
       "half_life_years": 3.0,
       "ranking_rules": "2026-12.1",
       "min_active_works": 2,
       "min_cited_works": 2,
-      "n_global": 98,
+      "n_global": 100,
       "n_europe": 48,
-      "n_cited_global": 100,
-      "n_cited_europe": 47,
-      "leader": "Ian Power",
-      "leader_cited": "Ian Power",
-      "europe_share_in_top100": 21
+      "n_cited_global": 94,
+      "n_cited_europe": 50,
+      "leader": "Herbert T. Schaef",
+      "leader_cited": "Éric H. Oelkers",
+      "europe_share_in_top100": 20
     },
     {
       "pathway": "Biomass Burial",
@@ -265,11 +265,11 @@
       "researchers": 360,
       "count_from": 2010,
       "active_from": 2021,
-      "global_csv": "/data/v1/2026-12.3/top100_biomass-burial.csv",
-      "europe_csv": "/data/v1/2026-12.3/top50_europe_biomass-burial.csv",
-      "cited_global_csv": "/data/v1/2026-12.3/top100_cited_biomass-burial.csv",
-      "cited_europe_csv": "/data/v1/2026-12.3/top50_europe_cited_biomass-burial.csv",
-      "papers_csv": "/data/v1/2026-12.3/top100_biomass-burial_papers.csv",
+      "global_csv": "/data/v1/2026-12.4/top100_biomass-burial.csv",
+      "europe_csv": "/data/v1/2026-12.4/top50_europe_biomass-burial.csv",
+      "cited_global_csv": "/data/v1/2026-12.4/top100_cited_biomass-burial.csv",
+      "cited_europe_csv": "/data/v1/2026-12.4/top50_europe_cited_biomass-burial.csv",
+      "papers_csv": "/data/v1/2026-12.4/top100_biomass-burial_papers.csv",
       "half_life_years": 3.0,
       "ranking_rules": "2026-12.1",
       "min_active_works": 2,
@@ -293,11 +293,11 @@
         "/data/researchers/general-cdr/",
         "/data/researchers/cdr-in-general/"
       ],
-      "global_csv": "/data/v1/2026-12.3/top100_cross-cutting-cdr.csv",
-      "europe_csv": "/data/v1/2026-12.3/top50_europe_cross-cutting-cdr.csv",
-      "cited_global_csv": "/data/v1/2026-12.3/top100_cited_cross-cutting-cdr.csv",
-      "cited_europe_csv": "/data/v1/2026-12.3/top50_europe_cited_cross-cutting-cdr.csv",
-      "papers_csv": "/data/v1/2026-12.3/top100_cross-cutting-cdr_papers.csv",
+      "global_csv": "/data/v1/2026-12.4/top100_cross-cutting-cdr.csv",
+      "europe_csv": "/data/v1/2026-12.4/top50_europe_cross-cutting-cdr.csv",
+      "cited_global_csv": "/data/v1/2026-12.4/top100_cited_cross-cutting-cdr.csv",
+      "cited_europe_csv": "/data/v1/2026-12.4/top50_europe_cited_cross-cutting-cdr.csv",
+      "papers_csv": "/data/v1/2026-12.4/top100_cross-cutting-cdr_papers.csv",
       "half_life_years": 3.0,
       "ranking_rules": "2026-12.1",
       "min_active_works": 2,
@@ -313,29 +313,29 @@
   ],
   "files": [
     {
-      "path": "/data/v1/2026-12.3/companies.csv",
+      "path": "/data/v1/2026-12.4/companies.csv",
       "dataset": "companies",
       "table": "companies",
-      "rows": 869,
-      "sha256": "4f810f9da6bc0a092bd238281336d7c51210a166037f1f01cf25c098269d2f61",
-      "bytes": 702146,
+      "rows": 875,
+      "sha256": "aa7c655dfd4e5167348db523cfe5c7ef02e6ad549340c95fb76cee890721da5d",
+      "bytes": 707192,
       "license": "CC BY-NC-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "description": "Published carbon removal companies: suppliers and enabling companies with pathway, method, role, country, status with the date of its evidence, EU size class and registries."
     },
     {
-      "path": "/data/v1/2026-12.3/companies.json",
+      "path": "/data/v1/2026-12.4/companies.json",
       "dataset": "companies",
       "table": "companies",
-      "rows": 869,
-      "sha256": "21853a22c1182bbfc78bdaa2bc93fb166b7e1664658da050b5f2916bdf78de56",
-      "bytes": 1033759,
+      "rows": 875,
+      "sha256": "4d002f71d2a85b85b071e797c693ebd79252efbbcceb683a7e5df4e5b7100b0c",
+      "bytes": 1041101,
       "license": "CC BY-NC-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "description": "Published carbon removal companies: suppliers and enabling companies with pathway, method, role, country, status with the date of its evidence, EU size class and registries."
     },
     {
-      "path": "/data/v1/2026-12.3/companies_closed.csv",
+      "path": "/data/v1/2026-12.4/companies_closed.csv",
       "dataset": "companies",
       "table": "companies",
       "rows": 34,
@@ -346,7 +346,7 @@
       "description": "Companies whose end is documented (shut down, insolvent, absorbed, or no longer in carbon removal), with the date, what happened and the source. They are not in companies.csv."
     },
     {
-      "path": "/data/v1/2026-12.3/companies_closed.json",
+      "path": "/data/v1/2026-12.4/companies_closed.json",
       "dataset": "companies",
       "table": "companies",
       "rows": 34,
@@ -357,227 +357,227 @@
       "description": "Companies whose end is documented (shut down, insolvent, absorbed, or no longer in carbon removal), with the date, what happened and the source. They are not in companies.csv."
     },
     {
-      "path": "/data/v1/2026-12.3/researchers_by_country.csv",
+      "path": "/data/v1/2026-12.4/researchers_by_country.csv",
       "dataset": "researchers",
       "table": "researchers",
-      "rows": 131,
-      "sha256": "dc181736a5c6d20e6b8550496a5617cdedf7979b4c3e3e3908f30d843a888ff3",
-      "bytes": 3178,
+      "rows": 133,
+      "sha256": "28749e911bb1aac12412913f85b2fa9dc4f3aa98145f3be5bfe1e1ab92d3e6c8",
+      "bytes": 3227,
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "description": "CDR researchers per country (count, share): researchers with a counted work since 2010."
     },
     {
-      "path": "/data/v1/2026-12.3/researchers_by_country.json",
+      "path": "/data/v1/2026-12.4/researchers_by_country.json",
       "dataset": "researchers",
       "table": "researchers",
-      "rows": 131,
-      "sha256": "5df6ac4af9055038e79b4dd50a2623d40fb5ee773675b6289b6ea64fe711589a",
-      "bytes": 10343,
+      "rows": 133,
+      "sha256": "a517fcfdd07d0449f99909a20016e9eba09c3a63e4b0f2d2f9bfc9b7b4ce4b07",
+      "bytes": 10502,
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "description": "CDR researchers per country (count, share): researchers with a counted work since 2010."
     },
     {
-      "path": "/data/v1/2026-12.3/researchers_by_pathway.csv",
+      "path": "/data/v1/2026-12.4/researchers_by_pathway.csv",
       "dataset": "researchers",
       "table": "researchers",
       "rows": 8,
-      "sha256": "4f6de4321fd5937b0b410dd62d96aa946711f142a761850278057482360efb06",
-      "bytes": 214,
+      "sha256": "f481f802488aa5137cab9ac93200088d2b40ed56205a1eb94946fbf7067ee2a2",
+      "bytes": 215,
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "description": "CDR researchers per main pathway: researchers with a counted work since 2010, each once, under the pathway with most of their works."
     },
     {
-      "path": "/data/v1/2026-12.3/researchers_by_pathway.json",
+      "path": "/data/v1/2026-12.4/researchers_by_pathway.json",
       "dataset": "researchers",
       "table": "researchers",
       "rows": 8,
-      "sha256": "bdc0e10ede887d8bdbd20c581fc432a126c3ed1b3c35faf6459dd932263f08ed",
-      "bytes": 496,
+      "sha256": "9c0b2fd2ff0d5cd32c507f4195993ec2287fbce549964eda8c04e8231c7f14db",
+      "bytes": 497,
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "description": "CDR researchers per main pathway: researchers with a counted work since 2010, each once, under the pathway with most of their works."
     },
     {
-      "path": "/data/v1/2026-12.3/researchers_by_country_pathway.csv",
+      "path": "/data/v1/2026-12.4/researchers_by_country_pathway.csv",
       "dataset": "researchers",
       "table": "researchers",
-      "rows": 561,
-      "sha256": "1f7fd1f2dbf993c59d23fa49d6766da07c82d535821511f5e3348c02db6727d0",
-      "bytes": 9689,
+      "rows": 575,
+      "sha256": "10f02c5f82796577e7a1e83a4f9281f79420cb72beeec5ec59585bbdd56c7097",
+      "bytes": 10009,
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "description": "CDR researchers per country and main pathway: researchers with a counted work since 2010."
     },
     {
-      "path": "/data/v1/2026-12.3/researchers_by_country_pathway.json",
+      "path": "/data/v1/2026-12.4/researchers_by_country_pathway.json",
       "dataset": "researchers",
       "table": "researchers",
-      "rows": 561,
-      "sha256": "17eca8be6ac3b651432b1d37b94bcd1fb91eefea94f32dc651191620880ec237",
-      "bytes": 34356,
+      "rows": 575,
+      "sha256": "9d6ba9f51d472eb0cf021face5b345f6128c6622d6ba421794f038d2ad672b7e",
+      "bytes": 35292,
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "description": "CDR researchers per country and main pathway: researchers with a counted work since 2010."
     },
     {
-      "path": "/data/v1/2026-12.3/researchers_by_sector.csv",
+      "path": "/data/v1/2026-12.4/researchers_by_sector.csv",
       "dataset": "researchers",
       "table": "researchers",
       "rows": 8,
-      "sha256": "39563c3400825bfeb4d5054ef5cf4d2a6b78620d1924ebcb2cb605683006cef4",
+      "sha256": "7fce6ec6058f524c138c9c6924a73742a43ba5d6bfbb11d046efa0dea066da52",
       "bytes": 143,
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "description": "CDR researchers per sector of their institution: researchers with a counted work since 2010."
     },
     {
-      "path": "/data/v1/2026-12.3/researchers_by_sector.json",
+      "path": "/data/v1/2026-12.4/researchers_by_sector.json",
       "dataset": "researchers",
       "table": "researchers",
       "rows": 8,
-      "sha256": "c7cc5d7e39b044e7eeccc38f0221f33e6716248ae05e881d15fac0de1d16dcfc",
+      "sha256": "5689be32778432b1f621eabad52478b5c6f6574f5bd058a934abf57572d4a367",
       "bytes": 332,
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "description": "CDR researchers per sector of their institution: researchers with a counted work since 2010."
     },
     {
-      "path": "/data/v1/2026-12.3/cdr_papers_by_year.csv",
+      "path": "/data/v1/2026-12.4/cdr_papers_by_year.csv",
       "dataset": "researchers",
       "table": "papers",
       "rows": 6,
-      "sha256": "0a75d713235b6f192af8254b9d85854accfe7d234da5f15109511ad3479ec0d5",
+      "sha256": "21204c21ce8bebfd03af070c8f3567d4d582a738a5b1c00f0a557e5afe346739",
       "bytes": 76,
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "description": "Counted works per publication year, 2021 onwards; the sum is the headline number of papers."
     },
     {
-      "path": "/data/v1/2026-12.3/cdr_papers_by_year.json",
+      "path": "/data/v1/2026-12.4/cdr_papers_by_year.json",
       "dataset": "researchers",
       "table": "papers",
       "rows": 6,
-      "sha256": "42be67bdae323f6b2d8fa0efeeb03866ea16b319b4041b0caca3ac0177030003",
+      "sha256": "bc6d663bf031b7bd06ca46608e296f4a197c659f5263f71a35207def413d8923",
       "bytes": 166,
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "description": "Counted works per publication year, 2021 onwards; the sum is the headline number of papers."
     },
     {
-      "path": "/data/v1/2026-12.3/papers.csv",
+      "path": "/data/v1/2026-12.4/papers.csv",
       "dataset": "researchers",
       "table": "papers",
-      "rows": 9683,
-      "sha256": "6ace98e486169bba7d8f2b6bd9baa4ae75fb0b8f7fd1d45a6589478058b58b7b",
-      "bytes": 3465158,
+      "rows": 10381,
+      "sha256": "32bc50a93d67c0b55fdb7b887cd4376e2de5062dd0a7412e5e698b5d3aec80dc",
+      "bytes": 3731324,
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
-      "description": "Every counted work on carbon removal since 2010 once (9,683 works): title, year, kind, venue, authors by name, pathways, citations, kind of study and of evidence, link. No abstracts."
+      "description": "Every counted work on carbon removal since 2010 once (10,381 works): title, year, kind, venue, authors by name, pathways, citations, kind of study and of evidence, link. No abstracts."
     },
     {
-      "path": "/data/v1/2026-12.3/papers.json",
+      "path": "/data/v1/2026-12.4/papers.json",
       "dataset": "researchers",
       "table": "papers",
-      "rows": 9683,
-      "sha256": "28eecac0688f2cdfb3bd7b48bc5d895ddd1fb4a841687e643a8406b55d075221",
-      "bytes": 5121127,
+      "rows": 10381,
+      "sha256": "389027caf2df5107a12a88dc58d23fd7223bccfde1b2221bdb6cd42bf9489185",
+      "bytes": 5506643,
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
-      "description": "Every counted work on carbon removal since 2010 once (9,683 works): title, year, kind, venue, authors by name, pathways, citations, kind of study and of evidence, link. No abstracts."
+      "description": "Every counted work on carbon removal since 2010 once (10,381 works): title, year, kind, venue, authors by name, pathways, citations, kind of study and of evidence, link. No abstracts."
     },
     {
-      "path": "/data/v1/2026-12.3/top100_dac.csv",
+      "path": "/data/v1/2026-12.4/top100_dac.csv",
       "dataset": "researchers",
       "table": "researchers",
       "rows": 99,
-      "sha256": "66858d626548ec85f124a436905638c5debefa4c310f52830d42e63ddceeb070",
+      "sha256": "7a9bbaef60327b0f3de3b8849ee335f2047e2c2264910977ff63524ca50e5515",
       "bytes": 26215,
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "description": "The most active DAC researchers worldwide (99, at most 100): CDR works since 2021 weighted by age (half-life 3 years), at least 2 works; equal score, equal rank; citation rank included."
     },
     {
-      "path": "/data/v1/2026-12.3/top100_dac.json",
+      "path": "/data/v1/2026-12.4/top100_dac.json",
       "dataset": "researchers",
       "table": "researchers",
       "rows": 99,
-      "sha256": "c518c1e1a647c8cfcc359101a3e0647935216a4a3a2645809c2b165cc3d2e81e",
+      "sha256": "947c09e77b6e119f83ea5bb1943a7279fe0b2cb64d217a11b3b543158d81c565",
       "bytes": 57836,
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "description": "The most active DAC researchers worldwide (99, at most 100): CDR works since 2021 weighted by age (half-life 3 years), at least 2 works; equal score, equal rank; citation rank included."
     },
     {
-      "path": "/data/v1/2026-12.3/top50_europe_dac.csv",
+      "path": "/data/v1/2026-12.4/top50_europe_dac.csv",
       "dataset": "researchers",
       "table": "researchers",
       "rows": 49,
-      "sha256": "60efaf5639487a3e70b2826fddebe97eb7841aa73b6aba7515671a92b2a66f20",
+      "sha256": "5a29d30c6040bcc8422968e28086d7cbcc5426a4a9f99143319bbcd382c1ec5c",
       "bytes": 12776,
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "description": "The most active DAC researchers in Europe (49, at most 50; EU27 + UK, CH, NO, IS and other non-EU)."
     },
     {
-      "path": "/data/v1/2026-12.3/top50_europe_dac.json",
+      "path": "/data/v1/2026-12.4/top50_europe_dac.json",
       "dataset": "researchers",
       "table": "researchers",
       "rows": 49,
-      "sha256": "cbd1d06ff8b9875fc83a81924f646b66b0dd4be24ac66a9697c65d23f307f49a",
+      "sha256": "b9818ad6e47f596334b6082c33c0668a63775d978e3d45615c09c47a3fe7a24a",
       "bytes": 28295,
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "description": "The most active DAC researchers in Europe (49, at most 50; EU27 + UK, CH, NO, IS and other non-EU)."
     },
     {
-      "path": "/data/v1/2026-12.3/top100_cited_dac.csv",
+      "path": "/data/v1/2026-12.4/top100_cited_dac.csv",
       "dataset": "researchers",
       "table": "researchers",
       "rows": 100,
-      "sha256": "b8ceefdd08816071ac8fddc6ed00949de4b218158e19dfc4393b9d5cfbe3fb31",
+      "sha256": "60b685849ac92d8c55ee2e221231398cbc8d01712752b9954cba93456bdf52c6",
       "bytes": 26162,
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "description": "The most cited DAC researchers worldwide (100, at most 100): citations to their CDR works since 2021, at least 2 works; equal count, equal rank; activity rank included."
     },
     {
-      "path": "/data/v1/2026-12.3/top100_cited_dac.json",
+      "path": "/data/v1/2026-12.4/top100_cited_dac.json",
       "dataset": "researchers",
       "table": "researchers",
       "rows": 100,
-      "sha256": "ea65e7786b69ffc9aab529012dbb23e5b3c2e70131172e4354881c5344ea60bd",
+      "sha256": "b7babd1326627d11f3e2381b3271a75b3b520b31deb7f3b262baccfacbac2c78",
       "bytes": 58008,
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "description": "The most cited DAC researchers worldwide (100, at most 100): citations to their CDR works since 2021, at least 2 works; equal count, equal rank; activity rank included."
     },
     {
-      "path": "/data/v1/2026-12.3/top50_europe_cited_dac.csv",
+      "path": "/data/v1/2026-12.4/top50_europe_cited_dac.csv",
       "dataset": "researchers",
       "table": "researchers",
       "rows": 50,
-      "sha256": "11087efce529ae383a59199f7dd93ab2987b55e88de27fe9150a7b7b2bfede5a",
+      "sha256": "720c36bb63e505094ddc4109828fe0fd1eda209951404067c934825a23d43428",
       "bytes": 13013,
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "description": "The most cited DAC researchers in Europe (50, at most 50)."
     },
     {
-      "path": "/data/v1/2026-12.3/top50_europe_cited_dac.json",
+      "path": "/data/v1/2026-12.4/top50_europe_cited_dac.json",
       "dataset": "researchers",
       "table": "researchers",
       "rows": 50,
-      "sha256": "70c130a9f8f87c8a0c3690008e381a48c4acd65d5b30ab5a5330bba1b09f34d7",
+      "sha256": "82ff4c9cff482763db1d645e99228ca3c228e4683d3dfcf64bdaecc6f5f9e355",
       "bytes": 28813,
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "description": "The most cited DAC researchers in Europe (50, at most 50)."
     },
     {
-      "path": "/data/v1/2026-12.3/top100_dac_papers.csv",
+      "path": "/data/v1/2026-12.4/top100_dac_papers.csv",
       "dataset": "researchers",
       "table": "papers",
       "rows": 1554,
@@ -588,7 +588,7 @@
       "description": "Every paper counted for the DAC top lists: one row per person and paper (ranks in the four lists, paper id, year, title, citations, pathway tags, link)."
     },
     {
-      "path": "/data/v1/2026-12.3/top100_dac_papers.json",
+      "path": "/data/v1/2026-12.4/top100_dac_papers.json",
       "dataset": "researchers",
       "table": "papers",
       "rows": 1554,
@@ -599,7 +599,7 @@
       "description": "Every paper counted for the DAC top lists: one row per person and paper (ranks in the four lists, paper id, year, title, citations, pathway tags, link)."
     },
     {
-      "path": "/data/v1/2026-12.3/top100_beccs.csv",
+      "path": "/data/v1/2026-12.4/top100_beccs.csv",
       "dataset": "researchers",
       "table": "researchers",
       "rows": 100,
@@ -610,7 +610,7 @@
       "description": "The most active BECCS researchers worldwide (100, at most 100): CDR works since 2021 weighted by age (half-life 3 years), at least 2 works; equal score, equal rank; citation rank included."
     },
     {
-      "path": "/data/v1/2026-12.3/top100_beccs.json",
+      "path": "/data/v1/2026-12.4/top100_beccs.json",
       "dataset": "researchers",
       "table": "researchers",
       "rows": 100,
@@ -621,7 +621,7 @@
       "description": "The most active BECCS researchers worldwide (100, at most 100): CDR works since 2021 weighted by age (half-life 3 years), at least 2 works; equal score, equal rank; citation rank included."
     },
     {
-      "path": "/data/v1/2026-12.3/top50_europe_beccs.csv",
+      "path": "/data/v1/2026-12.4/top50_europe_beccs.csv",
       "dataset": "researchers",
       "table": "researchers",
       "rows": 49,
@@ -632,7 +632,7 @@
       "description": "The most active BECCS researchers in Europe (49, at most 50; EU27 + UK, CH, NO, IS and other non-EU)."
     },
     {
-      "path": "/data/v1/2026-12.3/top50_europe_beccs.json",
+      "path": "/data/v1/2026-12.4/top50_europe_beccs.json",
       "dataset": "researchers",
       "table": "researchers",
       "rows": 49,
@@ -643,7 +643,7 @@
       "description": "The most active BECCS researchers in Europe (49, at most 50; EU27 + UK, CH, NO, IS and other non-EU)."
     },
     {
-      "path": "/data/v1/2026-12.3/top100_cited_beccs.csv",
+      "path": "/data/v1/2026-12.4/top100_cited_beccs.csv",
       "dataset": "researchers",
       "table": "researchers",
       "rows": 99,
@@ -654,7 +654,7 @@
       "description": "The most cited BECCS researchers worldwide (99, at most 100): citations to their CDR works since 2021, at least 2 works; equal count, equal rank; activity rank included."
     },
     {
-      "path": "/data/v1/2026-12.3/top100_cited_beccs.json",
+      "path": "/data/v1/2026-12.4/top100_cited_beccs.json",
       "dataset": "researchers",
       "table": "researchers",
       "rows": 99,
@@ -665,7 +665,7 @@
       "description": "The most cited BECCS researchers worldwide (99, at most 100): citations to their CDR works since 2021, at least 2 works; equal count, equal rank; activity rank included."
     },
     {
-      "path": "/data/v1/2026-12.3/top50_europe_cited_beccs.csv",
+      "path": "/data/v1/2026-12.4/top50_europe_cited_beccs.csv",
       "dataset": "researchers",
       "table": "researchers",
       "rows": 49,
@@ -676,7 +676,7 @@
       "description": "The most cited BECCS researchers in Europe (49, at most 50)."
     },
     {
-      "path": "/data/v1/2026-12.3/top50_europe_cited_beccs.json",
+      "path": "/data/v1/2026-12.4/top50_europe_cited_beccs.json",
       "dataset": "researchers",
       "table": "researchers",
       "rows": 49,
@@ -687,7 +687,7 @@
       "description": "The most cited BECCS researchers in Europe (49, at most 50)."
     },
     {
-      "path": "/data/v1/2026-12.3/top100_beccs_papers.csv",
+      "path": "/data/v1/2026-12.4/top100_beccs_papers.csv",
       "dataset": "researchers",
       "table": "papers",
       "rows": 756,
@@ -698,7 +698,7 @@
       "description": "Every paper counted for the BECCS top lists: one row per person and paper (ranks in the four lists, paper id, year, title, citations, pathway tags, link)."
     },
     {
-      "path": "/data/v1/2026-12.3/top100_beccs_papers.json",
+      "path": "/data/v1/2026-12.4/top100_beccs_papers.json",
       "dataset": "researchers",
       "table": "papers",
       "rows": 756,
@@ -709,7 +709,7 @@
       "description": "Every paper counted for the BECCS top lists: one row per person and paper (ranks in the four lists, paper id, year, title, citations, pathway tags, link)."
     },
     {
-      "path": "/data/v1/2026-12.3/top100_enhanced-weathering.csv",
+      "path": "/data/v1/2026-12.4/top100_enhanced-weathering.csv",
       "dataset": "researchers",
       "table": "researchers",
       "rows": 100,
@@ -720,7 +720,7 @@
       "description": "The most active Enhanced Weathering researchers worldwide (100, at most 100): CDR works since 2021 weighted by age (half-life 3 years), at least 2 works; equal score, equal rank; citation rank included."
     },
     {
-      "path": "/data/v1/2026-12.3/top100_enhanced-weathering.json",
+      "path": "/data/v1/2026-12.4/top100_enhanced-weathering.json",
       "dataset": "researchers",
       "table": "researchers",
       "rows": 100,
@@ -731,7 +731,7 @@
       "description": "The most active Enhanced Weathering researchers worldwide (100, at most 100): CDR works since 2021 weighted by age (half-life 3 years), at least 2 works; equal score, equal rank; citation rank included."
     },
     {
-      "path": "/data/v1/2026-12.3/top50_europe_enhanced-weathering.csv",
+      "path": "/data/v1/2026-12.4/top50_europe_enhanced-weathering.csv",
       "dataset": "researchers",
       "table": "researchers",
       "rows": 50,
@@ -742,7 +742,7 @@
       "description": "The most active Enhanced Weathering researchers in Europe (50, at most 50; EU27 + UK, CH, NO, IS and other non-EU)."
     },
     {
-      "path": "/data/v1/2026-12.3/top50_europe_enhanced-weathering.json",
+      "path": "/data/v1/2026-12.4/top50_europe_enhanced-weathering.json",
       "dataset": "researchers",
       "table": "researchers",
       "rows": 50,
@@ -753,7 +753,7 @@
       "description": "The most active Enhanced Weathering researchers in Europe (50, at most 50; EU27 + UK, CH, NO, IS and other non-EU)."
     },
     {
-      "path": "/data/v1/2026-12.3/top100_cited_enhanced-weathering.csv",
+      "path": "/data/v1/2026-12.4/top100_cited_enhanced-weathering.csv",
       "dataset": "researchers",
       "table": "researchers",
       "rows": 99,
@@ -764,7 +764,7 @@
       "description": "The most cited Enhanced Weathering researchers worldwide (99, at most 100): citations to their CDR works since 2021, at least 2 works; equal count, equal rank; activity rank included."
     },
     {
-      "path": "/data/v1/2026-12.3/top100_cited_enhanced-weathering.json",
+      "path": "/data/v1/2026-12.4/top100_cited_enhanced-weathering.json",
       "dataset": "researchers",
       "table": "researchers",
       "rows": 99,
@@ -775,7 +775,7 @@
       "description": "The most cited Enhanced Weathering researchers worldwide (99, at most 100): citations to their CDR works since 2021, at least 2 works; equal count, equal rank; activity rank included."
     },
     {
-      "path": "/data/v1/2026-12.3/top50_europe_cited_enhanced-weathering.csv",
+      "path": "/data/v1/2026-12.4/top50_europe_cited_enhanced-weathering.csv",
       "dataset": "researchers",
       "table": "researchers",
       "rows": 50,
@@ -786,7 +786,7 @@
       "description": "The most cited Enhanced Weathering researchers in Europe (50, at most 50)."
     },
     {
-      "path": "/data/v1/2026-12.3/top50_europe_cited_enhanced-weathering.json",
+      "path": "/data/v1/2026-12.4/top50_europe_cited_enhanced-weathering.json",
       "dataset": "researchers",
       "table": "researchers",
       "rows": 50,
@@ -797,7 +797,7 @@
       "description": "The most cited Enhanced Weathering researchers in Europe (50, at most 50)."
     },
     {
-      "path": "/data/v1/2026-12.3/top100_enhanced-weathering_papers.csv",
+      "path": "/data/v1/2026-12.4/top100_enhanced-weathering_papers.csv",
       "dataset": "researchers",
       "table": "papers",
       "rows": 1215,
@@ -808,7 +808,7 @@
       "description": "Every paper counted for the Enhanced Weathering top lists: one row per person and paper (ranks in the four lists, paper id, year, title, citations, pathway tags, link)."
     },
     {
-      "path": "/data/v1/2026-12.3/top100_enhanced-weathering_papers.json",
+      "path": "/data/v1/2026-12.4/top100_enhanced-weathering_papers.json",
       "dataset": "researchers",
       "table": "papers",
       "rows": 1215,
@@ -819,29 +819,29 @@
       "description": "Every paper counted for the Enhanced Weathering top lists: one row per person and paper (ranks in the four lists, paper id, year, title, citations, pathway tags, link)."
     },
     {
-      "path": "/data/v1/2026-12.3/top100_ocean-cdr.csv",
+      "path": "/data/v1/2026-12.4/top100_ocean-cdr.csv",
       "dataset": "researchers",
       "table": "researchers",
       "rows": 100,
-      "sha256": "9ec9c0f4af36e4f6d1cb2e13c26070ce4d226d43024eda013866630b43a2fc04",
+      "sha256": "ef7d02ab608398b2b27b6c4fe968428975bf8233040d11060cb50c0971ae52fa",
       "bytes": 26680,
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "description": "The most active Ocean CDR researchers worldwide (100, at most 100): CDR works since 2021 weighted by age (half-life 3 years), at least 2 works; equal score, equal rank; citation rank included."
     },
     {
-      "path": "/data/v1/2026-12.3/top100_ocean-cdr.json",
+      "path": "/data/v1/2026-12.4/top100_ocean-cdr.json",
       "dataset": "researchers",
       "table": "researchers",
       "rows": 100,
-      "sha256": "ec106312e3a701d19aa5d5325093bb68e61db20dead62b84320802b495f0bf50",
+      "sha256": "5dfec8812bd935074dae2a0697bc06ac067b99cdc09936a7f0bca07929080ee3",
       "bytes": 58625,
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "description": "The most active Ocean CDR researchers worldwide (100, at most 100): CDR works since 2021 weighted by age (half-life 3 years), at least 2 works; equal score, equal rank; citation rank included."
     },
     {
-      "path": "/data/v1/2026-12.3/top50_europe_ocean-cdr.csv",
+      "path": "/data/v1/2026-12.4/top50_europe_ocean-cdr.csv",
       "dataset": "researchers",
       "table": "researchers",
       "rows": 49,
@@ -852,7 +852,7 @@
       "description": "The most active Ocean CDR researchers in Europe (49, at most 50; EU27 + UK, CH, NO, IS and other non-EU)."
     },
     {
-      "path": "/data/v1/2026-12.3/top50_europe_ocean-cdr.json",
+      "path": "/data/v1/2026-12.4/top50_europe_ocean-cdr.json",
       "dataset": "researchers",
       "table": "researchers",
       "rows": 49,
@@ -863,29 +863,29 @@
       "description": "The most active Ocean CDR researchers in Europe (49, at most 50; EU27 + UK, CH, NO, IS and other non-EU)."
     },
     {
-      "path": "/data/v1/2026-12.3/top100_cited_ocean-cdr.csv",
+      "path": "/data/v1/2026-12.4/top100_cited_ocean-cdr.csv",
       "dataset": "researchers",
       "table": "researchers",
       "rows": 100,
-      "sha256": "7372072585e86a296f13bad0aded0927d661c8dfd2957cc3ef46c503cb7db70c",
+      "sha256": "699f1065f5da19a2cff3d6d8913f6543bd96fe51dec27f6fda2c529bbbbc6234",
       "bytes": 26786,
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "description": "The most cited Ocean CDR researchers worldwide (100, at most 100): citations to their CDR works since 2021, at least 2 works; equal count, equal rank; activity rank included."
     },
     {
-      "path": "/data/v1/2026-12.3/top100_cited_ocean-cdr.json",
+      "path": "/data/v1/2026-12.4/top100_cited_ocean-cdr.json",
       "dataset": "researchers",
       "table": "researchers",
       "rows": 100,
-      "sha256": "d7d34641a79ad65b48bc4c631d0524fd874565cf77477e5d62844fc68d1f273e",
+      "sha256": "a5c9b4d99b93e1a63242bf2de19a2a91b691f1cfd7bff2aa4cf2ea00d38eaeab",
       "bytes": 58614,
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "description": "The most cited Ocean CDR researchers worldwide (100, at most 100): citations to their CDR works since 2021, at least 2 works; equal count, equal rank; activity rank included."
     },
     {
-      "path": "/data/v1/2026-12.3/top50_europe_cited_ocean-cdr.csv",
+      "path": "/data/v1/2026-12.4/top50_europe_cited_ocean-cdr.csv",
       "dataset": "researchers",
       "table": "researchers",
       "rows": 50,
@@ -896,7 +896,7 @@
       "description": "The most cited Ocean CDR researchers in Europe (50, at most 50)."
     },
     {
-      "path": "/data/v1/2026-12.3/top50_europe_cited_ocean-cdr.json",
+      "path": "/data/v1/2026-12.4/top50_europe_cited_ocean-cdr.json",
       "dataset": "researchers",
       "table": "researchers",
       "rows": 50,
@@ -907,51 +907,51 @@
       "description": "The most cited Ocean CDR researchers in Europe (50, at most 50)."
     },
     {
-      "path": "/data/v1/2026-12.3/top100_ocean-cdr_papers.csv",
+      "path": "/data/v1/2026-12.4/top100_ocean-cdr_papers.csv",
       "dataset": "researchers",
       "table": "papers",
-      "rows": 1082,
-      "sha256": "b7ba9176b9b807432a05ea1fa8a7b89b2c058c4f85676976ff5de3a9dd8de7b0",
-      "bytes": 278220,
+      "rows": 1083,
+      "sha256": "bceb66f6fcd2f6f118da286ee1fddabd582d737c26d917f59885ef8cc3307be6",
+      "bytes": 278469,
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "description": "Every paper counted for the Ocean CDR top lists: one row per person and paper (ranks in the four lists, paper id, year, title, citations, pathway tags, link)."
     },
     {
-      "path": "/data/v1/2026-12.3/top100_ocean-cdr_papers.json",
+      "path": "/data/v1/2026-12.4/top100_ocean-cdr_papers.json",
       "dataset": "researchers",
       "table": "papers",
-      "rows": 1082,
-      "sha256": "e3cf7314ef024e83cd4bb8e56e5ffcdd8dc3c91b90606d765e0976f5de17c5ee",
-      "bytes": 472704,
+      "rows": 1083,
+      "sha256": "10f38bd69a775f1cf081247f5c9c1bd3f2be33b609f515b23dbaaa23f284d72b",
+      "bytes": 473136,
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "description": "Every paper counted for the Ocean CDR top lists: one row per person and paper (ranks in the four lists, paper id, year, title, citations, pathway tags, link)."
     },
     {
-      "path": "/data/v1/2026-12.3/top100_biochar.csv",
+      "path": "/data/v1/2026-12.4/top100_biochar.csv",
       "dataset": "researchers",
       "table": "researchers",
       "rows": 97,
-      "sha256": "c5bbf77001fca1a9707e67c6382080aceaa1f4b1bc45784d78dbb34b5fbfa86c",
+      "sha256": "33780ab8367dd12edfe6bb9532180d3e03c67f8de36f2c203f610a1c19176c1b",
       "bytes": 25080,
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "description": "The most active Biochar researchers worldwide (97, at most 100): CDR works since 2021 weighted by age (half-life 3 years), at least 2 works; equal score, equal rank; citation rank included."
     },
     {
-      "path": "/data/v1/2026-12.3/top100_biochar.json",
+      "path": "/data/v1/2026-12.4/top100_biochar.json",
       "dataset": "researchers",
       "table": "researchers",
       "rows": 97,
-      "sha256": "e6a1c639f663e73574c463d3414870297101b0bda4462c024fdd0e09ef9be181",
+      "sha256": "b3501f4e296c93bf24529ca44047bee3b2bf58916ec944befbb6555f02c9d7b2",
       "bytes": 56079,
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "description": "The most active Biochar researchers worldwide (97, at most 100): CDR works since 2021 weighted by age (half-life 3 years), at least 2 works; equal score, equal rank; citation rank included."
     },
     {
-      "path": "/data/v1/2026-12.3/top50_europe_biochar.csv",
+      "path": "/data/v1/2026-12.4/top50_europe_biochar.csv",
       "dataset": "researchers",
       "table": "researchers",
       "rows": 48,
@@ -962,7 +962,7 @@
       "description": "The most active Biochar researchers in Europe (48, at most 50; EU27 + UK, CH, NO, IS and other non-EU)."
     },
     {
-      "path": "/data/v1/2026-12.3/top50_europe_biochar.json",
+      "path": "/data/v1/2026-12.4/top50_europe_biochar.json",
       "dataset": "researchers",
       "table": "researchers",
       "rows": 48,
@@ -973,29 +973,29 @@
       "description": "The most active Biochar researchers in Europe (48, at most 50; EU27 + UK, CH, NO, IS and other non-EU)."
     },
     {
-      "path": "/data/v1/2026-12.3/top100_cited_biochar.csv",
+      "path": "/data/v1/2026-12.4/top100_cited_biochar.csv",
       "dataset": "researchers",
       "table": "researchers",
       "rows": 100,
-      "sha256": "722e22dc6886340b45f21ccb6bb27116ca227d7f3771c7598355920038f046b9",
+      "sha256": "8a62fffbfeb7c3e451ffa06bceb9bd705ea8eb478dbe18663af3fcbed3cfa6ca",
       "bytes": 26136,
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "description": "The most cited Biochar researchers worldwide (100, at most 100): citations to their CDR works since 2021, at least 2 works; equal count, equal rank; activity rank included."
     },
     {
-      "path": "/data/v1/2026-12.3/top100_cited_biochar.json",
+      "path": "/data/v1/2026-12.4/top100_cited_biochar.json",
       "dataset": "researchers",
       "table": "researchers",
       "rows": 100,
-      "sha256": "02af6ef370fa7a6c71f9ff6f9ad4bdac8f38181b3a5a919b436dcd9546821574",
+      "sha256": "07a908ca95020335b7f17e26c824156c8cc5ac1ffa47586bf2be03c66a439e89",
       "bytes": 57990,
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "description": "The most cited Biochar researchers worldwide (100, at most 100): citations to their CDR works since 2021, at least 2 works; equal count, equal rank; activity rank included."
     },
     {
-      "path": "/data/v1/2026-12.3/top50_europe_cited_biochar.csv",
+      "path": "/data/v1/2026-12.4/top50_europe_cited_biochar.csv",
       "dataset": "researchers",
       "table": "researchers",
       "rows": 49,
@@ -1006,7 +1006,7 @@
       "description": "The most cited Biochar researchers in Europe (49, at most 50)."
     },
     {
-      "path": "/data/v1/2026-12.3/top50_europe_cited_biochar.json",
+      "path": "/data/v1/2026-12.4/top50_europe_cited_biochar.json",
       "dataset": "researchers",
       "table": "researchers",
       "rows": 49,
@@ -1017,7 +1017,7 @@
       "description": "The most cited Biochar researchers in Europe (49, at most 50)."
     },
     {
-      "path": "/data/v1/2026-12.3/top100_biochar_papers.csv",
+      "path": "/data/v1/2026-12.4/top100_biochar_papers.csv",
       "dataset": "researchers",
       "table": "papers",
       "rows": 1109,
@@ -1028,7 +1028,7 @@
       "description": "Every paper counted for the Biochar top lists: one row per person and paper (ranks in the four lists, paper id, year, title, citations, pathway tags, link)."
     },
     {
-      "path": "/data/v1/2026-12.3/top100_biochar_papers.json",
+      "path": "/data/v1/2026-12.4/top100_biochar_papers.json",
       "dataset": "researchers",
       "table": "papers",
       "rows": 1109,
@@ -1039,117 +1039,117 @@
       "description": "Every paper counted for the Biochar top lists: one row per person and paper (ranks in the four lists, paper id, year, title, citations, pathway tags, link)."
     },
     {
-      "path": "/data/v1/2026-12.3/top100_mineralization.csv",
+      "path": "/data/v1/2026-12.4/top100_mineralization.csv",
       "dataset": "researchers",
       "table": "researchers",
-      "rows": 98,
-      "sha256": "df4bb5d511257f7103b035b7d4097dbf8c539a9090e9e29a8dca4413ed42e2b3",
-      "bytes": 24978,
+      "rows": 100,
+      "sha256": "68240f48ea6fce806b189c3fe3c703b6eed6b434cd06897a92762b61d145f1a7",
+      "bytes": 25667,
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
-      "description": "The most active Mineralization researchers worldwide (98, at most 100): CDR works since 2021 weighted by age (half-life 3 years), at least 2 works; equal score, equal rank; citation rank included."
+      "description": "The most active Mineralization researchers worldwide (100, at most 100): CDR works since 2021 weighted by age (half-life 3 years), at least 2 works; equal score, equal rank; citation rank included."
     },
     {
-      "path": "/data/v1/2026-12.3/top100_mineralization.json",
+      "path": "/data/v1/2026-12.4/top100_mineralization.json",
       "dataset": "researchers",
       "table": "researchers",
-      "rows": 98,
-      "sha256": "0199f0f7024475aecfdad47bee6f678932255b3684df28dbb574ed7e44743060",
-      "bytes": 56293,
+      "rows": 100,
+      "sha256": "9fc22ca1b3b7957389453b2aedb55326c286c79ee8e33c8d225adf5b941ddf68",
+      "bytes": 57714,
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
-      "description": "The most active Mineralization researchers worldwide (98, at most 100): CDR works since 2021 weighted by age (half-life 3 years), at least 2 works; equal score, equal rank; citation rank included."
+      "description": "The most active Mineralization researchers worldwide (100, at most 100): CDR works since 2021 weighted by age (half-life 3 years), at least 2 works; equal score, equal rank; citation rank included."
     },
     {
-      "path": "/data/v1/2026-12.3/top50_europe_mineralization.csv",
+      "path": "/data/v1/2026-12.4/top50_europe_mineralization.csv",
       "dataset": "researchers",
       "table": "researchers",
       "rows": 48,
-      "sha256": "ad81663a3bf643f5f5dda5b579a51a975442065e03407a3128f5ed2bfbd376be",
-      "bytes": 12021,
+      "sha256": "a3412a7f45a203fd10617c557e79c8bd63a9e8014e7c812a304b0ba4b17d98f2",
+      "bytes": 12162,
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "description": "The most active Mineralization researchers in Europe (48, at most 50; EU27 + UK, CH, NO, IS and other non-EU)."
     },
     {
-      "path": "/data/v1/2026-12.3/top50_europe_mineralization.json",
+      "path": "/data/v1/2026-12.4/top50_europe_mineralization.json",
       "dataset": "researchers",
       "table": "researchers",
       "rows": 48,
-      "sha256": "093a76426ecd0dbf52b3b7f8335dc15685601575f74bfc60fa09d0c89260656b",
-      "bytes": 27250,
+      "sha256": "b98ded4f96ae7826bbdf6da69c0c6f2bc183a98647c9e845269bf192138d7bf5",
+      "bytes": 27397,
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "description": "The most active Mineralization researchers in Europe (48, at most 50; EU27 + UK, CH, NO, IS and other non-EU)."
     },
     {
-      "path": "/data/v1/2026-12.3/top100_cited_mineralization.csv",
+      "path": "/data/v1/2026-12.4/top100_cited_mineralization.csv",
       "dataset": "researchers",
       "table": "researchers",
-      "rows": 100,
-      "sha256": "b1a448d3e521f4aae70d3e79aa4be65a820289d82b9fba9cb831a5f5ad834e62",
-      "bytes": 25431,
+      "rows": 94,
+      "sha256": "5ccee65247e628c7afb2d3d4ef94db55e5b0a8c9fc4844599fd7b6da04bb3f12",
+      "bytes": 23954,
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
-      "description": "The most cited Mineralization researchers worldwide (100, at most 100): citations to their CDR works since 2021, at least 2 works; equal count, equal rank; activity rank included."
+      "description": "The most cited Mineralization researchers worldwide (94, at most 100): citations to their CDR works since 2021, at least 2 works; equal count, equal rank; activity rank included."
     },
     {
-      "path": "/data/v1/2026-12.3/top100_cited_mineralization.json",
+      "path": "/data/v1/2026-12.4/top100_cited_mineralization.json",
       "dataset": "researchers",
       "table": "researchers",
-      "rows": 100,
-      "sha256": "1eadb3bed5d04cc68b3be92565cc5c62ddb5be1aa48133ec59590cf3af018e4a",
-      "bytes": 57307,
+      "rows": 94,
+      "sha256": "14b1a7963a0d5bf009b2650ec6ee5818108d529e74acb01d9da16a023a1c5bd7",
+      "bytes": 53918,
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
-      "description": "The most cited Mineralization researchers worldwide (100, at most 100): citations to their CDR works since 2021, at least 2 works; equal count, equal rank; activity rank included."
+      "description": "The most cited Mineralization researchers worldwide (94, at most 100): citations to their CDR works since 2021, at least 2 works; equal count, equal rank; activity rank included."
     },
     {
-      "path": "/data/v1/2026-12.3/top50_europe_cited_mineralization.csv",
+      "path": "/data/v1/2026-12.4/top50_europe_cited_mineralization.csv",
       "dataset": "researchers",
       "table": "researchers",
-      "rows": 47,
-      "sha256": "9a5cffb4aed2b34382cff6a8616ad0a077aab67e68d85233988488f6511d53d8",
-      "bytes": 11922,
+      "rows": 50,
+      "sha256": "8c4b4376eadd10fa4bb949e538911b93da4e5aba946f55c5ca151009b6b91265",
+      "bytes": 12517,
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
-      "description": "The most cited Mineralization researchers in Europe (47, at most 50)."
+      "description": "The most cited Mineralization researchers in Europe (50, at most 50)."
     },
     {
-      "path": "/data/v1/2026-12.3/top50_europe_cited_mineralization.json",
+      "path": "/data/v1/2026-12.4/top50_europe_cited_mineralization.json",
       "dataset": "researchers",
       "table": "researchers",
-      "rows": 47,
-      "sha256": "5a746d5c70f71e33c6dc66cd2a450fe8b30c180b160c01552aa31dc03f339e26",
-      "bytes": 26777,
+      "rows": 50,
+      "sha256": "98be4c0ca57741655f06a05cdd8363eb2e17b5ee2bd1723cde09ca57be96229b",
+      "bytes": 28349,
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
-      "description": "The most cited Mineralization researchers in Europe (47, at most 50)."
+      "description": "The most cited Mineralization researchers in Europe (50, at most 50)."
     },
     {
-      "path": "/data/v1/2026-12.3/top100_mineralization_papers.csv",
+      "path": "/data/v1/2026-12.4/top100_mineralization_papers.csv",
       "dataset": "researchers",
       "table": "papers",
-      "rows": 541,
-      "sha256": "078cbce45d72de8a880b90b41af3950993b9434eb20cc1375235adbcd6e226fe",
-      "bytes": 143586,
+      "rows": 988,
+      "sha256": "66c2522a53ef84079663cd2134284d0d6d210d78cd90a13ad7147432bff1147f",
+      "bytes": 263786,
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "description": "Every paper counted for the Mineralization top lists: one row per person and paper (ranks in the four lists, paper id, year, title, citations, pathway tags, link)."
     },
     {
-      "path": "/data/v1/2026-12.3/top100_mineralization_papers.json",
+      "path": "/data/v1/2026-12.4/top100_mineralization_papers.json",
       "dataset": "researchers",
       "table": "papers",
-      "rows": 541,
-      "sha256": "482bf34aaffd813ff8435077c69f4b2d85e22ff803e921f4f5253b6c3f75235e",
-      "bytes": 241639,
+      "rows": 988,
+      "sha256": "d88a9e35a1c5070b98ae08bbd0c89f14e26a668a9d1c24d1e62aaace11c6adae",
+      "bytes": 443522,
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "description": "Every paper counted for the Mineralization top lists: one row per person and paper (ranks in the four lists, paper id, year, title, citations, pathway tags, link)."
     },
     {
-      "path": "/data/v1/2026-12.3/top100_biomass-burial.csv",
+      "path": "/data/v1/2026-12.4/top100_biomass-burial.csv",
       "dataset": "researchers",
       "table": "researchers",
       "rows": 25,
@@ -1160,7 +1160,7 @@
       "description": "The most active Biomass Burial researchers worldwide (25, at most 100): CDR works since 2021 weighted by age (half-life 3 years), at least 2 works; equal score, equal rank; citation rank included."
     },
     {
-      "path": "/data/v1/2026-12.3/top100_biomass-burial.json",
+      "path": "/data/v1/2026-12.4/top100_biomass-burial.json",
       "dataset": "researchers",
       "table": "researchers",
       "rows": 25,
@@ -1171,7 +1171,7 @@
       "description": "The most active Biomass Burial researchers worldwide (25, at most 100): CDR works since 2021 weighted by age (half-life 3 years), at least 2 works; equal score, equal rank; citation rank included."
     },
     {
-      "path": "/data/v1/2026-12.3/top50_europe_biomass-burial.csv",
+      "path": "/data/v1/2026-12.4/top50_europe_biomass-burial.csv",
       "dataset": "researchers",
       "table": "researchers",
       "rows": 10,
@@ -1182,7 +1182,7 @@
       "description": "The most active Biomass Burial researchers in Europe (10, at most 50; EU27 + UK, CH, NO, IS and other non-EU)."
     },
     {
-      "path": "/data/v1/2026-12.3/top50_europe_biomass-burial.json",
+      "path": "/data/v1/2026-12.4/top50_europe_biomass-burial.json",
       "dataset": "researchers",
       "table": "researchers",
       "rows": 10,
@@ -1193,7 +1193,7 @@
       "description": "The most active Biomass Burial researchers in Europe (10, at most 50; EU27 + UK, CH, NO, IS and other non-EU)."
     },
     {
-      "path": "/data/v1/2026-12.3/top100_cited_biomass-burial.csv",
+      "path": "/data/v1/2026-12.4/top100_cited_biomass-burial.csv",
       "dataset": "researchers",
       "table": "researchers",
       "rows": 25,
@@ -1204,7 +1204,7 @@
       "description": "The most cited Biomass Burial researchers worldwide (25, at most 100): citations to their CDR works since 2021, at least 2 works; equal count, equal rank; activity rank included."
     },
     {
-      "path": "/data/v1/2026-12.3/top100_cited_biomass-burial.json",
+      "path": "/data/v1/2026-12.4/top100_cited_biomass-burial.json",
       "dataset": "researchers",
       "table": "researchers",
       "rows": 25,
@@ -1215,7 +1215,7 @@
       "description": "The most cited Biomass Burial researchers worldwide (25, at most 100): citations to their CDR works since 2021, at least 2 works; equal count, equal rank; activity rank included."
     },
     {
-      "path": "/data/v1/2026-12.3/top50_europe_cited_biomass-burial.csv",
+      "path": "/data/v1/2026-12.4/top50_europe_cited_biomass-burial.csv",
       "dataset": "researchers",
       "table": "researchers",
       "rows": 10,
@@ -1226,7 +1226,7 @@
       "description": "The most cited Biomass Burial researchers in Europe (10, at most 50)."
     },
     {
-      "path": "/data/v1/2026-12.3/top50_europe_cited_biomass-burial.json",
+      "path": "/data/v1/2026-12.4/top50_europe_cited_biomass-burial.json",
       "dataset": "researchers",
       "table": "researchers",
       "rows": 10,
@@ -1237,7 +1237,7 @@
       "description": "The most cited Biomass Burial researchers in Europe (10, at most 50)."
     },
     {
-      "path": "/data/v1/2026-12.3/top100_biomass-burial_papers.csv",
+      "path": "/data/v1/2026-12.4/top100_biomass-burial_papers.csv",
       "dataset": "researchers",
       "table": "papers",
       "rows": 68,
@@ -1248,7 +1248,7 @@
       "description": "Every paper counted for the Biomass Burial top lists: one row per person and paper (ranks in the four lists, paper id, year, title, citations, pathway tags, link)."
     },
     {
-      "path": "/data/v1/2026-12.3/top100_biomass-burial_papers.json",
+      "path": "/data/v1/2026-12.4/top100_biomass-burial_papers.json",
       "dataset": "researchers",
       "table": "papers",
       "rows": 68,
@@ -1259,73 +1259,73 @@
       "description": "Every paper counted for the Biomass Burial top lists: one row per person and paper (ranks in the four lists, paper id, year, title, citations, pathway tags, link)."
     },
     {
-      "path": "/data/v1/2026-12.3/top100_cross-cutting-cdr.csv",
+      "path": "/data/v1/2026-12.4/top100_cross-cutting-cdr.csv",
       "dataset": "researchers",
       "table": "researchers",
       "rows": 99,
-      "sha256": "efc845c42b7717b75e30eecbde2d6ad456b09316d65a4acb7efee34ee2505560",
+      "sha256": "bcfe2945fe723dd79a5d648efdd20b6131fb1b22f6e51339ec4090dd7fe5414c",
       "bytes": 26393,
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "description": "The most active CDR in general researchers worldwide (99, at most 100): CDR works since 2021 weighted by age (half-life 3 years), at least 2 works; equal score, equal rank; citation rank included."
     },
     {
-      "path": "/data/v1/2026-12.3/top100_cross-cutting-cdr.json",
+      "path": "/data/v1/2026-12.4/top100_cross-cutting-cdr.json",
       "dataset": "researchers",
       "table": "researchers",
       "rows": 99,
-      "sha256": "ced08d403f6638bb12b0485ecb562c9f33b37fa10007520206a7d896740183a0",
+      "sha256": "6f83d9df5839e08e62ab49b2d3a713c8766e790bb307eb72bf0343112b23cce5",
       "bytes": 58008,
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "description": "The most active CDR in general researchers worldwide (99, at most 100): CDR works since 2021 weighted by age (half-life 3 years), at least 2 works; equal score, equal rank; citation rank included."
     },
     {
-      "path": "/data/v1/2026-12.3/top50_europe_cross-cutting-cdr.csv",
+      "path": "/data/v1/2026-12.4/top50_europe_cross-cutting-cdr.csv",
       "dataset": "researchers",
       "table": "researchers",
       "rows": 49,
-      "sha256": "75f513b150af34be6948731d70b766ba51353c7b4c558729f97fdda814010cc8",
+      "sha256": "2f883332556e5e0348ce8a1f148b238495aa259e53c314da52d0ae501b2d9659",
       "bytes": 13323,
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "description": "The most active CDR in general researchers in Europe (49, at most 50; EU27 + UK, CH, NO, IS and other non-EU)."
     },
     {
-      "path": "/data/v1/2026-12.3/top50_europe_cross-cutting-cdr.json",
+      "path": "/data/v1/2026-12.4/top50_europe_cross-cutting-cdr.json",
       "dataset": "researchers",
       "table": "researchers",
       "rows": 49,
-      "sha256": "7400e0855cc3a73e2216d547eef5a1014b6fe090e0fcc3e39de456ea36486b4f",
+      "sha256": "800fe3140b5fd0379a760eb10d1f72669d7b9236746641f52cf47b2676782fc5",
       "bytes": 28836,
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "description": "The most active CDR in general researchers in Europe (49, at most 50; EU27 + UK, CH, NO, IS and other non-EU)."
     },
     {
-      "path": "/data/v1/2026-12.3/top100_cited_cross-cutting-cdr.csv",
+      "path": "/data/v1/2026-12.4/top100_cited_cross-cutting-cdr.csv",
       "dataset": "researchers",
       "table": "researchers",
       "rows": 100,
-      "sha256": "358aa30672b74d65ea0435966874c319a0a2f3939d214a3a2a82a2eec9551b05",
+      "sha256": "9d919bdf4660b3a705e2fcc39f83f5cc921916d5d01537b7918bb4de651b3095",
       "bytes": 26858,
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "description": "The most cited CDR in general researchers worldwide (100, at most 100): citations to their CDR works since 2021, at least 2 works; equal count, equal rank; activity rank included."
     },
     {
-      "path": "/data/v1/2026-12.3/top100_cited_cross-cutting-cdr.json",
+      "path": "/data/v1/2026-12.4/top100_cited_cross-cutting-cdr.json",
       "dataset": "researchers",
       "table": "researchers",
       "rows": 100,
-      "sha256": "9e15782a68e4ec2e759877959d1c642a9a768a02e7659289ba98833e926fbfdd",
+      "sha256": "fe3c9bae8c652d6a20d68e04658799f2c0681351c62d2638b912f70574fd7895",
       "bytes": 58692,
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "description": "The most cited CDR in general researchers worldwide (100, at most 100): citations to their CDR works since 2021, at least 2 works; equal count, equal rank; activity rank included."
     },
     {
-      "path": "/data/v1/2026-12.3/top50_europe_cited_cross-cutting-cdr.csv",
+      "path": "/data/v1/2026-12.4/top50_europe_cited_cross-cutting-cdr.csv",
       "dataset": "researchers",
       "table": "researchers",
       "rows": 50,
@@ -1336,7 +1336,7 @@
       "description": "The most cited CDR in general researchers in Europe (50, at most 50)."
     },
     {
-      "path": "/data/v1/2026-12.3/top50_europe_cited_cross-cutting-cdr.json",
+      "path": "/data/v1/2026-12.4/top50_europe_cited_cross-cutting-cdr.json",
       "dataset": "researchers",
       "table": "researchers",
       "rows": 50,
@@ -1347,7 +1347,7 @@
       "description": "The most cited CDR in general researchers in Europe (50, at most 50)."
     },
     {
-      "path": "/data/v1/2026-12.3/top100_cross-cutting-cdr_papers.csv",
+      "path": "/data/v1/2026-12.4/top100_cross-cutting-cdr_papers.csv",
       "dataset": "researchers",
       "table": "papers",
       "rows": 990,
@@ -1358,7 +1358,7 @@
       "description": "Every paper counted for the CDR in general top lists: one row per person and paper (ranks in the four lists, paper id, year, title, citations, pathway tags, link)."
     },
     {
-      "path": "/data/v1/2026-12.3/top100_cross-cutting-cdr_papers.json",
+      "path": "/data/v1/2026-12.4/top100_cross-cutting-cdr_papers.json",
       "dataset": "researchers",
       "table": "papers",
       "rows": 990,
@@ -1369,7 +1369,7 @@
       "description": "Every paper counted for the CDR in general top lists: one row per person and paper (ranks in the four lists, paper id, year, title, citations, pathway tags, link)."
     },
     {
-      "path": "/data/v1/2026-12.3/shops.csv",
+      "path": "/data/v1/2026-12.4/shops.csv",
       "dataset": "shops",
       "table": "shops",
       "rows": 14,
@@ -1380,7 +1380,7 @@
       "description": "Shops where a person can buy certified carbon removal: pathway, price per tonne, certifier, delivery time and ratings."
     },
     {
-      "path": "/data/v1/2026-12.3/shops.json",
+      "path": "/data/v1/2026-12.4/shops.json",
       "dataset": "shops",
       "table": "shops",
       "rows": 14,
